@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.sagiv1011.claude-usage-meter/1.0.0/com.sagiv1011.claude-usage-meter-v1.0.0.macroDeckPlugin",
+  "sha256": "84450bba2845c09b8c3713605fd2f92eead35c4c5576175cecdcc03451961660",
+  "size": 1125369,
+  "uploadedAt": "2026-11-28T15:22:47.319844+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.sagiv1011.claude-usage-meter/assets/fdb45cdff547fa70-fdb45cdff547fa7063b8e61308ea2ca8c7075290944faaac0c438271b23fca52.svg",
+      "sha256": "fdb45cdff547fa7063b8e61308ea2ca8c7075290944faaac0c438271b23fca52",
+      "size": 720,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sagiv1011.claude-usage-meter/assets/250e856506a44c28-250e856506a44c2846bf10fc13931372b36e66792795d03a920e9c0d7f4aef9c.png",
+        "sha256": "250e856506a44c2846bf10fc13931372b36e66792795d03a920e9c0d7f4aef9c",
+        "size": 172317,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sagiv1011.claude-usage-meter/assets/1461082b39546fa0-1461082b39546fa02b0bf208fe32e09ab972656717aa4596b5fe24fbc9e34c9d.png",
+        "sha256": "1461082b39546fa02b0bf208fe32e09ab972656717aa4596b5fe24fbc9e34c9d",
+        "size": 159774,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sagiv1011.claude-usage-meter/assets/abe8b07cbacf2099-abe8b07cbacf2099c49d9f191c4807f661dba1eeb7cff3f08ae7a28778bbdaa7.png",
+        "sha256": "abe8b07cbacf2099c49d9f191c4807f661dba1eeb7cff3f08ae7a28778bbdaa7",
+        "size": 150538,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sagiv1011.claude-usage-meter/assets/7dcce1692f7404c6-7dcce1692f7404c6482c0d2ed9421928ef81235e61c0e0af9ccc45eb9bc90768.png",
+        "sha256": "7dcce1692f7404c6482c0d2ed9421928ef81235e61c0e0af9ccc45eb9bc90768",
+        "size": 122203,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sagiv1011.claude-usage-meter/assets/8c34187d17e9266e-8c34187d17e9266e63a1747a4d8828b3706e1587e3918514df2d29076ce61cf7.png",
+        "sha256": "8c34187d17e9266e63a1747a4d8828b3706e1587e3918514df2d29076ce61cf7",
+        "size": 167374,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sagiv1011.claude-usage-meter/assets/6e55e22fdbd7c63b-6e55e22fdbd7c63be02b6d7545b6212920c5fa86cb02f6f14998b173fc45c063.png",
+        "sha256": "6e55e22fdbd7c63be02b6d7545b6212920c5fa86cb02f6f14998b173fc45c063",
+        "size": 172518,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sagiv1011.claude-usage-meter/assets/e242cdc6fba51f03-e242cdc6fba51f03d6180bf7262881b07703d85375873f606cfdda1cfa97e667.png",
+        "sha256": "e242cdc6fba51f03d6180bf7262881b07703d85375873f606cfdda1cfa97e667",
+        "size": 172705,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sagiv1011.claude-usage-meter/assets/b174e09d54faae76-b174e09d54faae769429af2d54422ab01e8532705f9c0b1a713a0b2e568bdd6e.png",
+        "sha256": "b174e09d54faae769429af2d54422ab01e8532705f9c0b1a713a0b2e568bdd6e",
+        "size": 212273,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.0.0",
+    "commit": "01906b2b488bccffd2e04c4a88bed9eefb3d779b"
+  }
+}

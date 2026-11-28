@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 196,
-  "generatedAt": "2026-11-28T12:34:32.6790563+00:00",
+  "sequence": 197,
+  "generatedAt": "2026-11-28T19:29:26.2817139+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -197,6 +197,16 @@
     {
       "path": "certificates/cert_8da3bf7b04696bf185248bf08b42b4f5.sig",
       "sha256": "9a77e80f86301b9f0104be0952d154b75f13b37164be8198bcc6122952d32b20",
+      "size": 89
+    },
+    {
+      "path": "certificates/cert_945677286977d64ae7cb58bb01a08697.json",
+      "sha256": "dcedb56e34a535f2f41a14b4b6a98b3f8559207f87073061c78dc88b77720704",
+      "size": 624
+    },
+    {
+      "path": "certificates/cert_945677286977d64ae7cb58bb01a08697.sig",
+      "sha256": "0cdb893c9316e66b94957db286a570c7bf4d2187b3a7386d903c0c6e46ad15db",
       "size": 89
     },
     {
@@ -491,8 +501,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "aa621ab8981ace7853d721bae91160f8ad626cff1eebc6de7842e67ae1f205ff",
-      "size": 2124
+      "sha256": "50bcbe4f96617924ef23e230d7b6e719a97feca15b15184329407235585a025d",
+      "size": 2164
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -2328,6 +2338,31 @@
       "path": "plugins/com.pyflat.system-media/versions/1.3.0/manifest.json",
       "sha256": "9af1b7549409ae51e33f8897aed2d705e86510f31c0e681fe6cc7d5789126432",
       "size": 1848
+    },
+    {
+      "path": "plugins/com.sagiv1011.claude-usage-meter/manifest.json",
+      "sha256": "120d52daf871672175d7a0efdd5bd202bced23bb604d0f0d607def58dd21ed81",
+      "size": 791
+    },
+    {
+      "path": "plugins/com.sagiv1011.claude-usage-meter/versions/1.0.0/changelog.md",
+      "sha256": "2df052847dcb2b9f5d82ab1581cba9476fe19eab0efac2f219a4eafc316cc139",
+      "size": 311
+    },
+    {
+      "path": "plugins/com.sagiv1011.claude-usage-meter/versions/1.0.0/dependencies.json",
+      "sha256": "772dda12c751b650b45dff9309a40e3c0d2407330b11bd26646481438e0a4d11",
+      "size": 1676
+    },
+    {
+      "path": "plugins/com.sagiv1011.claude-usage-meter/versions/1.0.0/description.md",
+      "sha256": "fcea427218b1af181ccb7f2c2b5b4000a12d946d791d754bc84376c98615e7e0",
+      "size": 6323
+    },
+    {
+      "path": "plugins/com.sagiv1011.claude-usage-meter/versions/1.0.0/manifest.json",
+      "sha256": "c0b91f4718a1707db613bb6f1febd667911dacb55cabdc8727ac0c0dd6ff23a1",
+      "size": 3654
     },
     {
       "path": "plugins/com.sarti2004.dorideck/manifest.json",

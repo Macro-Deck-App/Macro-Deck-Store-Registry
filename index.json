@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/index.schema.json",
   "version": 1,
-  "generatedAt": "2026-11-26T10:45:56.8238744+00:00",
+  "generatedAt": "2026-11-28T19:29:26.2389514+00:00",
   "plugins": [
     "app.counttogether.counttogether-macro-deck-plugin",
     "com.alexand7e.claude-usage",
@@ -33,6 +33,7 @@
     "com.pyflat.printer-control",
     "com.pyflat.system-hotkeys",
     "com.pyflat.system-media",
+    "com.sagiv1011.claude-usage-meter",
     "com.sarti2004.dorideck",
     "com.sarti2004.metronome",
     "com.sarti2004.midi-router",
