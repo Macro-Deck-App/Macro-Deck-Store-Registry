@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 199,
-  "generatedAt": "2026-11-30T20:13:43.4278316+00:00",
+  "sequence": 200,
+  "generatedAt": "2026-12-01T08:26:55.7013208+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -501,8 +501,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "50bcbe4f96617924ef23e230d7b6e719a97feca15b15184329407235585a025d",
-      "size": 2164
+      "sha256": "91bd2a6df20f7354e00c790edbd41c73831df397c069ed7a93c2d8f618a29913",
+      "size": 2201
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -923,6 +923,31 @@
       "path": "plugins/com.cjhackeryt.steelseriessonar/versions/1.0.18/manifest.json",
       "sha256": "83a66af49474af47e19f86ac8f69ed2326b45daa359c625fbeda5bce9597d0c8",
       "size": 1899
+    },
+    {
+      "path": "plugins/com.cjhackeryt.sysvolumemixer/manifest.json",
+      "sha256": "7a35f33e001046a118e42567056d5325f617a4b8b421e8cfc4cb1da66bc3a06f",
+      "size": 647
+    },
+    {
+      "path": "plugins/com.cjhackeryt.sysvolumemixer/versions/26.11.30/changelog.md",
+      "sha256": "9bb5610ee461a9a561e0224e73696cc277830d64e3f4d7c245cc59709051f0bc",
+      "size": 46
+    },
+    {
+      "path": "plugins/com.cjhackeryt.sysvolumemixer/versions/26.11.30/dependencies.json",
+      "sha256": "2f8bc6b10e58fb83f39be96015a70e073496f9806cf68f973260d16106cedce7",
+      "size": 2206
+    },
+    {
+      "path": "plugins/com.cjhackeryt.sysvolumemixer/versions/26.11.30/description.md",
+      "sha256": "34b57b02f201aa9b9f636b13371fd49eb3b90e571d2b4b74c3489753cc85c5e9",
+      "size": 6430
+    },
+    {
+      "path": "plugins/com.cjhackeryt.sysvolumemixer/versions/26.11.30/manifest.json",
+      "sha256": "80791abab500e0ce4dcc6c850717d4221790e8c6c083cfe6964d60b30cf1fa44",
+      "size": 2238
     },
     {
       "path": "plugins/com.diegofdezab.volume-mixer/manifest.json",

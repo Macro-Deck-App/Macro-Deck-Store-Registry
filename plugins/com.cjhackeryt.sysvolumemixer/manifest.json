@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "SysVolumeMixer",
+  "id": "com.cjhackeryt.sysvolumemixer",
+  "latestVersion": "26.11.30",
+  "description": "A Windows per-application volume mixer for Macro Deck.",
+  "publisher": "cjhackeryt",
+  "repository": "https://github.com/Cjhackeryt/SysVolumeMixer",
+  "license": "MIT",
+  "createdAt": "2026-12-01T08:26:55.6955628+00:00",
+  "updatedAt": "2026-12-01T08:26:55.6955628+00:00",
+  "supportedRids": [
+    "win-x64"
+  ],
+  "tags": [
+    "system",
+    "music"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": true
+  }
+}
