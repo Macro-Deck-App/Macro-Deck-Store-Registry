@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 201,
-  "generatedAt": "2026-12-01T16:01:52.9528987+00:00",
+  "sequence": 202,
+  "generatedAt": "2026-12-02T20:43:44.537481+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -501,8 +501,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "91bd2a6df20f7354e00c790edbd41c73831df397c069ed7a93c2d8f618a29913",
-      "size": 2201
+      "sha256": "1caf463ef7faf8148da38f2b598853776a788c51243593245a815b55afadecdc",
+      "size": 2230
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -1558,6 +1558,31 @@
       "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.4.1/manifest.json",
       "sha256": "d27b8989d97d10f0bef23f3c703c317d1b6edf6478b7e7ff4aef08f008bd5bb6",
       "size": 2636
+    },
+    {
+      "path": "plugins/com.itaimarom.openrgb/manifest.json",
+      "sha256": "83a9a9c2b749ae95675a49988dde506fb8618a2acc057efc9835893f1dc08433",
+      "size": 827
+    },
+    {
+      "path": "plugins/com.itaimarom.openrgb/versions/1.0.21/changelog.md",
+      "sha256": "b50ce5888c96445f384333c16489d5b3be8003677b53f87a46f2c7412837ddd1",
+      "size": 1917
+    },
+    {
+      "path": "plugins/com.itaimarom.openrgb/versions/1.0.21/dependencies.json",
+      "sha256": "eabf7de989d29170068ce3e2f7db5acda7451adaf0dfbfa47abf197550c43812",
+      "size": 1666
+    },
+    {
+      "path": "plugins/com.itaimarom.openrgb/versions/1.0.21/description.md",
+      "sha256": "e39875c558a1c04b07ada1d5d7565a9215862246e95455bfa1e41c1516398f07",
+      "size": 10647
+    },
+    {
+      "path": "plugins/com.itaimarom.openrgb/versions/1.0.21/manifest.json",
+      "sha256": "2cf6b9bc42f4bf4d2fcea890e79b6907e7b92eadcfb838f779de74fdcea8d62d",
+      "size": 2181
     },
     {
       "path": "plugins/com.jhnnr.calendar/manifest.json",

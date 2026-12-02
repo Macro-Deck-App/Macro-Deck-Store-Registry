@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "OpenRGB Plugin",
+  "id": "com.itaimarom.openrgb",
+  "latestVersion": "1.0.21",
+  "description": "Profiles, colours, effects, brightness and music-synced light for your OpenRGB rig, straight from your deck.",
+  "publisher": "ItaiMarom",
+  "repository": "https://github.com/dominic25/ItaiMarom.OpenRgbPlugin",
+  "license": "Apache-2.0",
+  "createdAt": "2026-12-02T20:43:44.4920297+00:00",
+  "updatedAt": "2026-12-02T20:43:44.4920297+00:00",
+  "supportedRids": [
+    "linux-x64",
+    "osx-arm64",
+    "win-x64"
+  ],
+  "tags": [
+    "openrgb",
+    "rgb",
+    "lighting",
+    "led",
+    "lights",
+    "effects",
+    "hardware",
+    "utilities"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": true
+  }
+}

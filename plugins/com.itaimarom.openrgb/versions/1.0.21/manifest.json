@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.itaimarom.openrgb/1.0.21/com.itaimarom.openrgb-v1.0.21.macroDeckPlugin",
+  "sha256": "d57d1f6951992afc6965f3501168fd1a39ff3e1a01277011bde7e866be1c2cc7",
+  "size": 3581841,
+  "uploadedAt": "2026-12-02T16:01:29.721278+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.itaimarom.openrgb/assets/adbc931ab23c41bc-adbc931ab23c41bc16cdc83eabd23d2412a333ff1b6e2f18f4a3aa8168d5b836.svg",
+      "sha256": "adbc931ab23c41bc16cdc83eabd23d2412a333ff1b6e2f18f4a3aa8168d5b836",
+      "size": 2479,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.itaimarom.openrgb/assets/5a8211ec684d519e-5a8211ec684d519e8fb1a99a39cf7141b744e9065f21981a87a867cfa436f8a8.png",
+        "sha256": "5a8211ec684d519e8fb1a99a39cf7141b744e9065f21981a87a867cfa436f8a8",
+        "size": 540885,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.itaimarom.openrgb/assets/29ab2ff3057dd5bd-29ab2ff3057dd5bdfdef7a1bfbf46a987ff9d90576f48707ebea6fb51c059eec.png",
+        "sha256": "29ab2ff3057dd5bdfdef7a1bfbf46a987ff9d90576f48707ebea6fb51c059eec",
+        "size": 508941,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.itaimarom.openrgb/assets/2a467a20de79e603-2a467a20de79e6032f53c4ffeb5fb8eb2b2952e391b3bb5070809db70682955c.png",
+        "sha256": "2a467a20de79e6032f53c4ffeb5fb8eb2b2952e391b3bb5070809db70682955c",
+        "size": 627350,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.itaimarom.openrgb/assets/af3bd261a7bffc28-af3bd261a7bffc28df183770a23a27aee5054fe3070a8944f96058ec46f15ea8.png",
+        "sha256": "af3bd261a7bffc28df183770a23a27aee5054fe3070a8944f96058ec46f15ea8",
+        "size": 523359,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.0.21",
+    "commit": "b234110345fe5134ebe428b0349aece3a5f86921"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/index.schema.json",
   "version": 1,
-  "generatedAt": "2026-12-01T08:26:55.6955628+00:00",
+  "generatedAt": "2026-12-02T20:43:44.4920297+00:00",
   "plugins": [
     "app.counttogether.counttogether-macro-deck-plugin",
     "com.alexand7e.claude-usage",
@@ -21,6 +21,7 @@
     "com.inariix.mbxhub-plugin",
     "com.itaimarom.ip-camera",
     "com.itaimarom.libre-hardware-monitor",
+    "com.itaimarom.openrgb",
     "com.jhnnr.calendar",
     "com.keystonedigital.powertoys",
     "com.keystonedigital.razer",
