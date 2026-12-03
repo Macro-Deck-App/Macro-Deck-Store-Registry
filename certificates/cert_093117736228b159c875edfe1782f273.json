@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.macro-deck.app/macrodeck-certificate-v2.schema.json",
+  "schemaVersion": 2,
+  "subject": {
+    "kind": "creator",
+    "id": "401903510695707421",
+    "name": "JustToroo"
+  },
+  "algorithm": "ed25519",
+  "certificateId": "cert_093117736228b159c875edfe1782f273",
+  "publicKey": "I7ESO28QMTgYCl7HL/ViGzZeOTX7cz58QqiEv/c9EXY=",
+  "keyUsage": [
+    "package"
+  ],
+  "notBefore": "2026-11-30T14:33:28.733745+00:00",
+  "notAfter": "2027-12-08T21:49:51.930249+00:00",
+  "issuedAt": "2026-11-30T14:33:28.733745+00:00",
+  "rootKeyId": "root_2026",
+  "issuer": "cert_24148784d72c935869525b3822b3727d"
+}

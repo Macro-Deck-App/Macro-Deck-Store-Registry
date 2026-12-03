@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.synced-lyrics/1.0.0/com.justtorood.synced-lyrics-v1.0.0.macroDeckPlugin",
+  "sha256": "79b31df4b03ca8c3411fbe35197d3ea152205781da90c8f55515202b1df3e9ca",
+  "size": 7825539,
+  "uploadedAt": "2026-12-03T16:59:48.506781+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.synced-lyrics/assets/5c836cc5571f472d-5c836cc5571f472d61667012c23dc1a15e24b1ed430e772bc84daa0670d85f6d.svg",
+      "sha256": "5c836cc5571f472d61667012c23dc1a15e24b1ed430e772bc84daa0670d85f6d",
+      "size": 281,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.synced-lyrics/assets/616003f76305a233-616003f76305a233c59380a6e4a67abd93e2eddf927141820073e9fff5df9a01.png",
+        "sha256": "616003f76305a233c59380a6e4a67abd93e2eddf927141820073e9fff5df9a01",
+        "size": 115769,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.synced-lyrics/assets/07232afaf0d22ed9-07232afaf0d22ed91b435e82c63b801b27f3744f86c20001084df9a958f8c47e.png",
+        "sha256": "07232afaf0d22ed91b435e82c63b801b27f3744f86c20001084df9a958f8c47e",
+        "size": 164157,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.0.0",
+    "commit": "c17bd8117a9a828fd6b2ea5c18e4ce92ac6b7457"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/index.schema.json",
   "version": 1,
-  "generatedAt": "2026-12-02T20:43:44.4920297+00:00",
+  "generatedAt": "2026-12-03T19:59:56.1850281+00:00",
   "plugins": [
     "app.counttogether.counttogether-macro-deck-plugin",
     "com.alexand7e.claude-usage",
@@ -23,6 +23,7 @@
     "com.itaimarom.libre-hardware-monitor",
     "com.itaimarom.openrgb",
     "com.jhnnr.calendar",
+    "com.justtorood.synced-lyrics",
     "com.keystonedigital.powertoys",
     "com.keystonedigital.razer",
     "com.kickfireice.vesktop-bridge",

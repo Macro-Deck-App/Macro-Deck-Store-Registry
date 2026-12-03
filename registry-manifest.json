@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 202,
-  "generatedAt": "2026-12-02T20:43:44.537481+00:00",
+  "sequence": 203,
+  "generatedAt": "2026-12-03T19:59:56.2331537+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -37,6 +37,16 @@
     {
       "path": "certificates/cert_08c01ca2710a7f395f90d5ea764f820f.sig",
       "sha256": "2cda51ae27dd7e95805e9b0c65a9877546f42749b2580022811c29bf72d5f3be",
+      "size": 89
+    },
+    {
+      "path": "certificates/cert_093117736228b159c875edfe1782f273.json",
+      "sha256": "da9bacf1434fc90fca70c620200225f418579d3aefd81992bad0205d59542f16",
+      "size": 624
+    },
+    {
+      "path": "certificates/cert_093117736228b159c875edfe1782f273.sig",
+      "sha256": "3e27c72780d6c07ca6bfff014b2a8c38d054f95cf82e9118e1679443c10d0dad",
       "size": 89
     },
     {
@@ -501,8 +511,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "1caf463ef7faf8148da38f2b598853776a788c51243593245a815b55afadecdc",
-      "size": 2230
+      "sha256": "3fc5a93fe5d2859e239b4555f2065b6bf85c3277fb23f360e90c2ce5c547b1fb",
+      "size": 2266
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -1608,6 +1618,31 @@
       "path": "plugins/com.jhnnr.calendar/versions/1.0.0/manifest.json",
       "sha256": "486c54212e7e2ad8972bc8210c00e262bc6e7ee6eb2621f91a195174f8116b14",
       "size": 1149
+    },
+    {
+      "path": "plugins/com.justtorood.synced-lyrics/manifest.json",
+      "sha256": "470c3c60e3fc2b9a95962be5ac35b7a180711b7424f62bfe38fff50ded4ef0ce",
+      "size": 740
+    },
+    {
+      "path": "plugins/com.justtorood.synced-lyrics/versions/1.0.0/changelog.md",
+      "sha256": "426c9ec4c78d967f53c1e364649732f18158b4b13995f8f6dbd28a70507f0532",
+      "size": 1105
+    },
+    {
+      "path": "plugins/com.justtorood.synced-lyrics/versions/1.0.0/dependencies.json",
+      "sha256": "ade0a36603e90716ac4588a260559e3fba59cbba4f4792a447f399cefbdcbfbc",
+      "size": 1724
+    },
+    {
+      "path": "plugins/com.justtorood.synced-lyrics/versions/1.0.0/description.md",
+      "sha256": "4290aec20cfd13b905bf97bd96576d208ff4d29792dcb4ffef2b75200a035eb5",
+      "size": 4418
+    },
+    {
+      "path": "plugins/com.justtorood.synced-lyrics/versions/1.0.0/manifest.json",
+      "sha256": "9abbfbbaf9a9f858fc4c492de6f5930c0386857702732660be4ce4ca2cf598d2",
+      "size": 1534
     },
     {
       "path": "plugins/com.keystonedigital.powertoys/manifest.json",

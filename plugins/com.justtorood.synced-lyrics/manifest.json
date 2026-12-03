@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "Synced Lyrics for Spotify",
+  "id": "com.justtorood.synced-lyrics",
+  "latestVersion": "1.0.0",
+  "description": "Spotify\u0027s synced lyrics on your deck, line by line as the song plays.",
+  "publisher": "JustTorooD",
+  "repository": "https://github.com/JustTorooD/macrodeck-synced-lyrics",
+  "license": "MIT",
+  "createdAt": "2026-12-03T19:59:56.1850281+00:00",
+  "updatedAt": "2026-12-03T19:59:56.1850281+00:00",
+  "supportedRids": [
+    "win-x64"
+  ],
+  "tags": [
+    "music",
+    "media",
+    "spotify",
+    "lyrics",
+    "animated",
+    "lyric"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": true
+  }
+}
