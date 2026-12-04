@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 203,
-  "generatedAt": "2026-12-03T19:59:56.2331537+00:00",
+  "sequence": 204,
+  "generatedAt": "2026-12-04T22:37:13.2482977+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -511,8 +511,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "3fc5a93fe5d2859e239b4555f2065b6bf85c3277fb23f360e90c2ce5c547b1fb",
-      "size": 2266
+      "sha256": "c232b6d8ce3939f564bb1a4464ba827c53ef0f0f4795af3f26f212102e403722",
+      "size": 2312
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -1618,6 +1618,31 @@
       "path": "plugins/com.jhnnr.calendar/versions/1.0.0/manifest.json",
       "sha256": "486c54212e7e2ad8972bc8210c00e262bc6e7ee6eb2621f91a195174f8116b14",
       "size": 1149
+    },
+    {
+      "path": "plugins/com.justtorood.clip-controls-for-medal/manifest.json",
+      "sha256": "3f750e64d2c9365f4727cdb63e3b5ec46b53ff06f39bf5b5a4a3f372b108c9f3",
+      "size": 856
+    },
+    {
+      "path": "plugins/com.justtorood.clip-controls-for-medal/versions/1.0.0/changelog.md",
+      "sha256": "671b9776431b958d245392d1f7e483dde74c5730772474f29df063b0dbefd461",
+      "size": 1124
+    },
+    {
+      "path": "plugins/com.justtorood.clip-controls-for-medal/versions/1.0.0/dependencies.json",
+      "sha256": "5ec4f1fce9314ef4a420ae634509b0c2a67ebba0b046a6e71fe14263fa1b55e1",
+      "size": 3047
+    },
+    {
+      "path": "plugins/com.justtorood.clip-controls-for-medal/versions/1.0.0/description.md",
+      "sha256": "2c25c4b4666b28219b998c298902fb6b94c441ead9a5ebdf1b6fc7c0d43e1f2d",
+      "size": 2365
+    },
+    {
+      "path": "plugins/com.justtorood.clip-controls-for-medal/versions/1.0.0/manifest.json",
+      "sha256": "7f2985866d22a83915e71c6d7a93e9f09567182cfa9eaeace594e03fbedecc9c",
+      "size": 2292
     },
     {
       "path": "plugins/com.justtorood.synced-lyrics/manifest.json",

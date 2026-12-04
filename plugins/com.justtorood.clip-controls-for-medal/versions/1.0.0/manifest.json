@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.clip-controls-for-medal/1.0.0/com.justtorood.clip-controls-for-medal-v1.0.0.macroDeckPlugin",
+  "sha256": "3033c30b380364ed2958c15f8cd5eb9d1495e38256a293a6c9aee8a3f0907614",
+  "size": 1082753,
+  "uploadedAt": "2026-12-04T20:19:00.726402+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.clip-controls-for-medal/assets/e6e2d9699e7bfe4d-e6e2d9699e7bfe4d4452bc07ff8120fc396741146353cc36a07da71ee204932a.svg",
+      "sha256": "e6e2d9699e7bfe4d4452bc07ff8120fc396741146353cc36a07da71ee204932a",
+      "size": 403,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.clip-controls-for-medal/assets/d84898d86433770a-d84898d86433770ae3328dfd0b334ef40adbfc8916d8e3954d64259566c9cfc8.png",
+        "sha256": "d84898d86433770ae3328dfd0b334ef40adbfc8916d8e3954d64259566c9cfc8",
+        "size": 33861,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.clip-controls-for-medal/assets/96d4ecce7c6bbdba-96d4ecce7c6bbdba01aec9b960c705d341f832c547721a72024c077e3106b549.png",
+        "sha256": "96d4ecce7c6bbdba01aec9b960c705d341f832c547721a72024c077e3106b549",
+        "size": 33702,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.clip-controls-for-medal/assets/29c9195470403c88-29c9195470403c8882b980b3857134b366abdc0f3ad407392d264491f27eb4c1.png",
+        "sha256": "29c9195470403c8882b980b3857134b366abdc0f3ad407392d264491f27eb4c1",
+        "size": 34910,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.clip-controls-for-medal/assets/4d5ac4a57e657995-4d5ac4a57e6579950a044a566d34de19199ae5da773300a3c009e75f25e01c68.png",
+        "sha256": "4d5ac4a57e6579950a044a566d34de19199ae5da773300a3c009e75f25e01c68",
+        "size": 31548,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.0.0",
+    "commit": "a65489fbc6cab42858340880902a99d2933cb53a"
+  }
+}
