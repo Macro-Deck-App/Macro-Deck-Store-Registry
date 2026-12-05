@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 204,
-  "generatedAt": "2026-12-04T22:37:13.2482977+00:00",
+  "sequence": 205,
+  "generatedAt": "2026-12-05T10:01:34.8319602+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -1646,7 +1646,7 @@
     },
     {
       "path": "plugins/com.justtorood.synced-lyrics/manifest.json",
-      "sha256": "470c3c60e3fc2b9a95962be5ac35b7a180711b7424f62bfe38fff50ded4ef0ce",
+      "sha256": "79295ddbc4025c45dadbb2069d3add7688a7be0a1617e0457db990157a8566f7",
       "size": 740
     },
     {
@@ -1668,6 +1668,26 @@
       "path": "plugins/com.justtorood.synced-lyrics/versions/1.0.0/manifest.json",
       "sha256": "9abbfbbaf9a9f858fc4c492de6f5930c0386857702732660be4ce4ca2cf598d2",
       "size": 1534
+    },
+    {
+      "path": "plugins/com.justtorood.synced-lyrics/versions/1.1.0/changelog.md",
+      "sha256": "b61c0505a9e5a6b2ed77ac2e6599cb01f2d591ea7623f6052baf4e9d1adf3e51",
+      "size": 1701
+    },
+    {
+      "path": "plugins/com.justtorood.synced-lyrics/versions/1.1.0/dependencies.json",
+      "sha256": "08679396cfb365c690c1bbf15312640ee6e164b4b07e37d43dbc2f2596d7fc61",
+      "size": 1724
+    },
+    {
+      "path": "plugins/com.justtorood.synced-lyrics/versions/1.1.0/description.md",
+      "sha256": "754c7a1f958071ec587ba1127d652fe5af6debfae7cf7b1eb23180cc6b58beea",
+      "size": 6048
+    },
+    {
+      "path": "plugins/com.justtorood.synced-lyrics/versions/1.1.0/manifest.json",
+      "sha256": "5d784d4b1a8e3f788c0bfbe8a1ac17265fa1a6ce76dfc957878756c6a2a2fdc1",
+      "size": 1880
     },
     {
       "path": "plugins/com.keystonedigital.powertoys/manifest.json",

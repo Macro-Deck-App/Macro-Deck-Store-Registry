@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.synced-lyrics/1.1.0/com.justtorood.synced-lyrics-v1.1.0.macroDeckPlugin",
+  "sha256": "8a4917f61bd6710f118bee9c36fa4078e2b5e16af1caeee8b99983739729638d",
+  "size": 7875863,
+  "uploadedAt": "2026-12-05T07:50:12.800966+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.synced-lyrics/assets/5c836cc5571f472d-5c836cc5571f472d61667012c23dc1a15e24b1ed430e772bc84daa0670d85f6d.svg",
+      "sha256": "5c836cc5571f472d61667012c23dc1a15e24b1ed430e772bc84daa0670d85f6d",
+      "size": 281,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.synced-lyrics/assets/616003f76305a233-616003f76305a233c59380a6e4a67abd93e2eddf927141820073e9fff5df9a01.png",
+        "sha256": "616003f76305a233c59380a6e4a67abd93e2eddf927141820073e9fff5df9a01",
+        "size": 115769,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.synced-lyrics/assets/07232afaf0d22ed9-07232afaf0d22ed91b435e82c63b801b27f3744f86c20001084df9a958f8c47e.png",
+        "sha256": "07232afaf0d22ed91b435e82c63b801b27f3744f86c20001084df9a958f8c47e",
+        "size": 164157,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.justtorood.synced-lyrics/assets/b9b8ad3f6b70c481-b9b8ad3f6b70c481984ebcffd7fbbe501b52db04534a6c5e3866ebe0fc6b3fca.png",
+        "sha256": "b9b8ad3f6b70c481984ebcffd7fbbe501b52db04534a6c5e3866ebe0fc6b3fca",
+        "size": 245511,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.1.0",
+    "commit": "fa6302ab1dcf4df3a0bcd99d33dbf52c19085750"
+  }
+}
