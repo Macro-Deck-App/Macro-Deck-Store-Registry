@@ -3,13 +3,13 @@
   "kind": "plugin",
   "name": "Synced Lyrics for Spotify",
   "id": "com.justtorood.synced-lyrics",
-  "latestVersion": "1.1.0",
+  "latestVersion": "1.2.0",
   "description": "Spotify\u0027s synced lyrics on your deck, line by line as the song plays.",
   "publisher": "JustTorooD",
   "repository": "https://github.com/JustTorooD/macrodeck-synced-lyrics",
   "license": "MIT",
   "createdAt": "2026-12-03T19:59:56.1850281+00:00",
-  "updatedAt": "2026-12-05T10:01:34.8212066+00:00",
+  "updatedAt": "2026-12-05T16:22:06.2251106+00:00",
   "supportedRids": [
     "win-x64"
   ],
