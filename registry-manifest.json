@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 208,
-  "generatedAt": "2026-12-06T16:23:29.4808142+00:00",
+  "sequence": 209,
+  "generatedAt": "2026-12-07T07:23:48.792599+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -1061,8 +1061,8 @@
     },
     {
       "path": "plugins/com.eddyvenus.vikunja/manifest.json",
-      "sha256": "131f9d1902e8413c11bb1c4e758cef927489449b27688bc7ff0297eeb1f81ab5",
-      "size": 725
+      "sha256": "81a555895d30f2c776d2a33f37c79a2ccf137db051cc8be74c390d9b28ec704b",
+      "size": 726
     },
     {
       "path": "plugins/com.eddyvenus.vikunja/versions/1.0.0/changelog.md",
@@ -1103,6 +1103,26 @@
       "path": "plugins/com.eddyvenus.vikunja/versions/2.0.0/manifest.json",
       "sha256": "d2463154d9c8e3a28ea1ffb1ada0f20efa7074d5b0264b6f97e086f4c802579c",
       "size": 1832
+    },
+    {
+      "path": "plugins/com.eddyvenus.vikunja/versions/2.1.0/changelog.md",
+      "sha256": "0485e847de096e47e7bbbc560f33748379c6b5dbac11f70266c0422215a7c4a9",
+      "size": 1359
+    },
+    {
+      "path": "plugins/com.eddyvenus.vikunja/versions/2.1.0/dependencies.json",
+      "sha256": "eabf7de989d29170068ce3e2f7db5acda7451adaf0dfbfa47abf197550c43812",
+      "size": 1666
+    },
+    {
+      "path": "plugins/com.eddyvenus.vikunja/versions/2.1.0/description.md",
+      "sha256": "6cd177cd272d75878ee0f9da6eea4101bfac4db56ec060f94ce68749a0480f65",
+      "size": 8218
+    },
+    {
+      "path": "plugins/com.eddyvenus.vikunja/versions/2.1.0/manifest.json",
+      "sha256": "a95a2b2daad1badcbbd63e35ae0efe8256b7d2099be713611331fbae13f58c15",
+      "size": 1835
     },
     {
       "path": "plugins/com.hashashin.fxcommands/manifest.json",
