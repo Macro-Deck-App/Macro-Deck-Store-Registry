@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 211,
-  "generatedAt": "2026-12-07T21:09:45.2162237+00:00",
+  "sequence": 212,
+  "generatedAt": "2026-12-07T21:10:24.3367902+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -2896,8 +2896,8 @@
     },
     {
       "path": "plugins/com.sarti2004.midi-router/manifest.json",
-      "sha256": "62b8b70bc3c4b32d71ae5435a763687dd6a06207b769e4cd0e71b76c55ba0e51",
-      "size": 682
+      "sha256": "325fe0725a963a25c6d13533a3689b2c09ae10b5a86362ab93803ac25c886dd1",
+      "size": 706
     },
     {
       "path": "plugins/com.sarti2004.midi-router/versions/0.2.0/changelog.md",
@@ -2958,6 +2958,26 @@
       "path": "plugins/com.sarti2004.midi-router/versions/0.4.0/manifest.json",
       "sha256": "ed96d86556eed624545de5dc65eac603fdc1a19197f02ad0031094786ffa0d98",
       "size": 1512
+    },
+    {
+      "path": "plugins/com.sarti2004.midi-router/versions/0.5.1/changelog.md",
+      "sha256": "d674281670561261e859dc98ed26123d89a7ab90c4469c62c3ebe523ff356bbc",
+      "size": 410
+    },
+    {
+      "path": "plugins/com.sarti2004.midi-router/versions/0.5.1/dependencies.json",
+      "sha256": "4849e45b1467c8c363daced9d48fa8729438bff2c393ed86bb1874c259f8643f",
+      "size": 1860
+    },
+    {
+      "path": "plugins/com.sarti2004.midi-router/versions/0.5.1/description.md",
+      "sha256": "174182d5c920bb5e905681a2cf26c57ed8e7ac7e174c1506e8d50ea554575679",
+      "size": 6926
+    },
+    {
+      "path": "plugins/com.sarti2004.midi-router/versions/0.5.1/manifest.json",
+      "sha256": "644c032c6de2d236beeb155770a8c24d13191742e42e6a9ecd6c15aea303a935",
+      "size": 1855
     },
     {
       "path": "plugins/com.sertaycil.discord-soundboard/manifest.json",
