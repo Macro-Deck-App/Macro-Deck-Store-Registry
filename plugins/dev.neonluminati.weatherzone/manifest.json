@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "Weatherzone",
+  "id": "dev.neonluminati.weatherzone",
+  "latestVersion": "1.0.5",
+  "description": "Australian observations, a 7-day forecast, and an animated local radar with lightning, from Weatherzone.",
+  "publisher": "Neonluminati",
+  "repository": "https://github.com/Neonluminati/WeatherzonePlugin",
+  "license": "MIT",
+  "createdAt": "2026-12-07T07:28:09.0549612+00:00",
+  "updatedAt": "2026-12-07T07:28:09.0549612+00:00",
+  "supportedRids": [
+    "win-x64"
+  ],
+  "tags": [
+    "information"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": true
+  }
+}
