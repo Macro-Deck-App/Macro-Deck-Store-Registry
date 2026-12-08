@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 213,
-  "generatedAt": "2026-12-08T20:18:39.6018991+00:00",
+  "sequence": 214,
+  "generatedAt": "2026-12-08T20:36:44.5134013+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -521,8 +521,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "c566bee43edf800dcfca407f0d49f7d8e9f5d61976e417853e8b33b5c962a840",
-      "size": 2348
+      "sha256": "9d6b81751d55cb50d6f49e5bc99a8338241a67a855d160fce9ca7f575c652a55",
+      "size": 2389
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -3118,6 +3118,31 @@
       "path": "plugins/com.suchbyte.macrogotchi/versions/1.1.5/manifest.json",
       "sha256": "dd39cac1da24a1bd3c741934302496cc61e086d9b0b1d62fe61e69559aa6a3e3",
       "size": 1710
+    },
+    {
+      "path": "plugins/com.suchbyte.streamdeck-connector/manifest.json",
+      "sha256": "a8cd951eff214c565f29a57b40659d3b168817ed9d760920f14525cd48656c10",
+      "size": 872
+    },
+    {
+      "path": "plugins/com.suchbyte.streamdeck-connector/versions/0.1.0/changelog.md",
+      "sha256": "0cc297ea60219dffe764bad17076a2496b1053af536209346ecd17bd54349bdb",
+      "size": 145
+    },
+    {
+      "path": "plugins/com.suchbyte.streamdeck-connector/versions/0.1.0/dependencies.json",
+      "sha256": "8672c5dd25c65b134a8cac19b4a62916165f53c1eb2336f24e104459d3922f9c",
+      "size": 1811
+    },
+    {
+      "path": "plugins/com.suchbyte.streamdeck-connector/versions/0.1.0/description.md",
+      "sha256": "e14a76af22efd2a49209ba24bfca0da714762fa02ba7db93596c74d322b88b32",
+      "size": 8386
+    },
+    {
+      "path": "plugins/com.suchbyte.streamdeck-connector/versions/0.1.0/manifest.json",
+      "sha256": "21bab8a90a535924a66a7cf0c46ff9f92c3efa4ea17d88acd5a25e7786467e87",
+      "size": 2256
     },
     {
       "path": "plugins/com.suchbyte.todo-list-plugin/manifest.json",

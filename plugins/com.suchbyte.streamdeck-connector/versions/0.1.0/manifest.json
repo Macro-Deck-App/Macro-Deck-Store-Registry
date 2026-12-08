@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.suchbyte.streamdeck-connector/0.1.0/com.suchbyte.streamdeck-connector-v0.1.0.macroDeckPlugin",
+  "sha256": "6774d0751d586d2f231461653e8d4b79b01fa631519d26d7a766bfbf7a6e207e",
+  "size": 4606156,
+  "uploadedAt": "2026-12-08T17:23:27.505696+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.suchbyte.streamdeck-connector/assets/e19e7e0c21839949-e19e7e0c21839949676d15b1635d725feee8f8fe2f986b43fcde5df77b4bf3b7.png",
+      "sha256": "e19e7e0c21839949676d15b1635d725feee8f8fe2f986b43fcde5df77b4bf3b7",
+      "size": 198988,
+      "contentType": "image/png"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.suchbyte.streamdeck-connector/assets/fd1f6f776e387f1c-fd1f6f776e387f1c4fe61b6e47ab32e1f9785fde71439f3197b2a9eec6db3799.png",
+        "sha256": "fd1f6f776e387f1c4fe61b6e47ab32e1f9785fde71439f3197b2a9eec6db3799",
+        "size": 882469,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.suchbyte.streamdeck-connector/assets/27e8b6c0a188356f-27e8b6c0a188356f832ba805714095597aeeaa07fc7f58b378a458c5f43153bc.png",
+        "sha256": "27e8b6c0a188356f832ba805714095597aeeaa07fc7f58b378a458c5f43153bc",
+        "size": 1096319,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.suchbyte.streamdeck-connector/assets/d0e48290c29990ca-d0e48290c29990ca624ba7367fb16c69a935983d94136d1514da2f98324aecc9.png",
+        "sha256": "d0e48290c29990ca624ba7367fb16c69a935983d94136d1514da2f98324aecc9",
+        "size": 847794,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.suchbyte.streamdeck-connector/assets/5a5446c9e4d2e761-5a5446c9e4d2e761f556671b65baecaf21750547fca380531af69f26a5e619b1.png",
+        "sha256": "5a5446c9e4d2e761f556671b65baecaf21750547fca380531af69f26a5e619b1",
+        "size": 142691,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v0.1.0",
+    "commit": "2ea570c7352eb0408cf8045541654c5e027555fb"
+  }
+}

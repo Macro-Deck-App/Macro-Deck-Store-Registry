@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/index.schema.json",
   "version": 1,
-  "generatedAt": "2026-12-07T07:28:09.0549612+00:00",
+  "generatedAt": "2026-12-08T20:36:44.4551801+00:00",
   "plugins": [
     "app.counttogether.counttogether-macro-deck-plugin",
     "com.alexand7e.claude-usage",
@@ -44,6 +44,7 @@
     "com.sertaycil.discord-soundboard",
     "com.squibsland.beefweb",
     "com.suchbyte.ghub-batteries",
+    "com.suchbyte.streamdeck-connector",
     "com.suchbyte.todo-list-plugin",
     "com.tabsik12.ets2-telemetry",
     "com.tabsik12.minecraft-macrolink",

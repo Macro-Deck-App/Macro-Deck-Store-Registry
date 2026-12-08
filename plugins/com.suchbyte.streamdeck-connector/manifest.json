@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "Stream Deck Connector",
+  "id": "com.suchbyte.streamdeck-connector",
+  "latestVersion": "0.1.0",
+  "description": "Use your Elgato Stream Deck as a native Macro Deck device without requiring the Elgato Stream Deck software",
+  "publisher": "SuchByte",
+  "repository": "https://github.com/manuelmayer-dev/Macro-Deck-Stream-Deck-Connector",
+  "license": "MIT",
+  "createdAt": "2026-12-08T20:36:44.4551801+00:00",
+  "updatedAt": "2026-12-08T20:36:44.4551801+00:00",
+  "supportedRids": [
+    "linux-x64",
+    "osx-arm64",
+    "win-x64"
+  ],
+  "tags": [
+    "hardware",
+    "utilities",
+    "stream-deck",
+    "device",
+    "usb",
+    "keypad",
+    "macropad",
+    "buttons",
+    "elgato"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": true
+  }
+}
