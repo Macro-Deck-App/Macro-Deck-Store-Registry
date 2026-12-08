@@ -9,14 +9,15 @@
   "repository": "https://github.com/tabsik30/TuyaControlMD3",
   "license": "MIT",
   "createdAt": "2026-10-02T21:42:53.2311011+00:00",
-  "updatedAt": "2026-11-01T07:50:52.5907506+00:00",
+  "updatedAt": "2026-12-08T20:18:39.5968074+00:00",
   "supportedRids": [
     "win-x64"
   ],
   "tags": [
-    "smart-home",
     "tuya",
-    "light"
+    "light",
+    "smart-home",
+    "hardware"
   ],
   "ai": {
     "interaction": false,

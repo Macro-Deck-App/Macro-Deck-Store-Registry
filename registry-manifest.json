@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 212,
-  "generatedAt": "2026-12-07T21:10:24.3367902+00:00",
+  "sequence": 213,
+  "generatedAt": "2026-12-08T20:18:39.6018991+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -3376,8 +3376,8 @@
     },
     {
       "path": "plugins/com.tabsik12.tuya-control/manifest.json",
-      "sha256": "2f786165ef99e8fa6173351ba7820abb4ad0ca576d1960c49209d40cce42f76b",
-      "size": 697
+      "sha256": "bb51b023f6347c45e0c464e4f25e2af8453837d6b408952f01fc39b244d9a225",
+      "size": 713
     },
     {
       "path": "plugins/com.tabsik12.tuya-control/versions/1.0.4/changelog.md",
