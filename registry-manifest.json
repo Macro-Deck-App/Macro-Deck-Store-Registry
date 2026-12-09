@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 216,
-  "generatedAt": "2026-12-09T20:33:37.552343+00:00",
+  "sequence": 217,
+  "generatedAt": "2026-12-09T20:33:55.8931044+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -451,8 +451,8 @@
     },
     {
       "path": "icon-packs/com.simplyjames.mdi-icons/manifest.json",
-      "sha256": "259bab050a0eede9cbe0a6d05d97b2b2b29b30f97eedd899b42f445df45f8789",
-      "size": 534
+      "sha256": "b3fbe7024ded5aa8dc75e740981ea8b0fc2479669d27c35fe842837c22e6d128",
+      "size": 583
     },
     {
       "path": "icon-packs/com.simplyjames.mdi-icons/versions/1.0.0/changelog.md",
@@ -461,8 +461,8 @@
     },
     {
       "path": "icon-packs/com.simplyjames.mdi-icons/versions/1.0.0/description.md",
-      "sha256": "08c587341aa939990d3d01dd78e04a65d7556ebade9e60f04d425223c2ed9335",
-      "size": 198
+      "sha256": "2c797e566dd5327d81be7d503fc227fcee87183e10a64babb1f9810835eb236e",
+      "size": 347
     },
     {
       "path": "icon-packs/com.simplyjames.mdi-icons/versions/1.0.0/manifest.json",
