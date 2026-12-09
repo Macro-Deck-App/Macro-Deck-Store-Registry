@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.molicherry.feishin-support/1.0.0/com.molicherry.feishin-support-v1.0.0.macroDeckPlugin",
+  "sha256": "eb60e2889763af09ebf74ada407ff6bd1146d23f5d3a4cf54b2431cc6709a275",
+  "size": 1184816,
+  "uploadedAt": "2026-12-09T07:09:07.770755+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.molicherry.feishin-support/assets/bf840967d93acf82-bf840967d93acf8264a8ec7c28f58a3a01440691f3e39219d64701087a1132ca.png",
+      "sha256": "bf840967d93acf8264a8ec7c28f58a3a01440691f3e39219d64701087a1132ca",
+      "size": 33172,
+      "contentType": "image/png"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.molicherry.feishin-support/assets/1f52cd0c5c3943b3-1f52cd0c5c3943b385b6bc62e66e047ac5b08a30c1d7a195c81194578b9aa6fa.png",
+        "sha256": "1f52cd0c5c3943b385b6bc62e66e047ac5b08a30c1d7a195c81194578b9aa6fa",
+        "size": 271787,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.molicherry.feishin-support/assets/020ae82df446e383-020ae82df446e383c4c40a119115212dc8d2667204f2617f56d2cad757719c86.png",
+        "sha256": "020ae82df446e383c4c40a119115212dc8d2667204f2617f56d2cad757719c86",
+        "size": 74740,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.molicherry.feishin-support/assets/3ef557f45e3a86ed-3ef557f45e3a86ed8f40c6ccfbaf19b3d01173afa2a16355b00e90c4f19edf4f.png",
+        "sha256": "3ef557f45e3a86ed8f40c6ccfbaf19b3d01173afa2a16355b00e90c4f19edf4f",
+        "size": 10166,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.0.0",
+    "commit": "763312480cd0452017d6d4fc162bf8c4f6382675"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "Feishin",
+  "id": "com.molicherry.feishin-support",
+  "latestVersion": "1.0.0",
+  "description": "Control Feishin from Macro Deck with full music-player integration. This plugin connects to Feishin\u2019s Remote Control server to provide play/pause, next/previous, shuffle, repeat, seek, and volume cont",
+  "publisher": "MoliCherry",
+  "repository": "https://github.com/M0liCherry/MacroDeck-Feishin",
+  "license": "MIT",
+  "createdAt": "2026-12-09T11:04:21.5628248+00:00",
+  "updatedAt": "2026-12-09T11:04:21.5628248+00:00",
+  "supportedRids": [
+    "win-x64"
+  ],
+  "tags": [
+    "music",
+    "player",
+    "lyrics",
+    "controls"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": false
+  }
+}

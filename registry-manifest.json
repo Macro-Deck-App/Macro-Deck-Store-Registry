@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 214,
-  "generatedAt": "2026-12-08T20:36:44.5134013+00:00",
+  "sequence": 215,
+  "generatedAt": "2026-12-09T11:04:21.5701411+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -127,6 +127,16 @@
     {
       "path": "certificates/cert_4f65e3b5ae7832dc9525d619af589905.sig",
       "sha256": "c3ad15220d56139c089eb70b20b120f85754470eaa84c9b9c52118fa5010f9fa",
+      "size": 89
+    },
+    {
+      "path": "certificates/cert_544b861ac769684d8900d4e428ed4b45.json",
+      "sha256": "8d577245ea809e84d027898ac615e69c43a03bfc12e252e34d0e40149435f772",
+      "size": 627
+    },
+    {
+      "path": "certificates/cert_544b861ac769684d8900d4e428ed4b45.sig",
+      "sha256": "a0fc1d89c61c1acc22ff980ee2921b8b72511cd7df1d07c63429b5914af087ac",
       "size": 89
     },
     {
@@ -521,8 +531,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "9d6b81751d55cb50d6f49e5bc99a8338241a67a855d160fce9ca7f575c652a55",
-      "size": 2389
+      "sha256": "9db0e4df9e58ef15e8815aee941763958eae9755ff73e38e659daa5c6003d6d9",
+      "size": 2427
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -1988,6 +1998,31 @@
       "path": "plugins/com.m-hume.windsurf-gauges/versions/1.5.9/manifest.json",
       "sha256": "b347c8736154904a875f695b5be389eb84c5de08d4072cb9670d9ef6b29e399e",
       "size": 1180
+    },
+    {
+      "path": "plugins/com.molicherry.feishin-support/manifest.json",
+      "sha256": "a3186a609266f32b83f42baa86bfcb2ea6d44f4e1dfe3bcb3af6fbe7cf1f00c0",
+      "size": 823
+    },
+    {
+      "path": "plugins/com.molicherry.feishin-support/versions/1.0.0/changelog.md",
+      "sha256": "117438c7e6ceb6657495fb33df64b602ea53ac6f89652e398b19f9f3518e74f5",
+      "size": 2250
+    },
+    {
+      "path": "plugins/com.molicherry.feishin-support/versions/1.0.0/dependencies.json",
+      "sha256": "5a28e2902c1195d2cc656f29c7766feabb5c48f053837a89e6f98803f4becb0d",
+      "size": 1704
+    },
+    {
+      "path": "plugins/com.molicherry.feishin-support/versions/1.0.0/description.md",
+      "sha256": "f5aa47fd425de1503dfe28be33ecbdc5fa26122614d377064cc96ca8c78deb87",
+      "size": 2415
+    },
+    {
+      "path": "plugins/com.molicherry.feishin-support/versions/1.0.0/manifest.json",
+      "sha256": "91d212ce826399cab65b571524dbe51d8cd615859594d1c7e23cc9e8962ea620",
+      "size": 1883
     },
     {
       "path": "plugins/com.multidisplayvcp.client/manifest.json",

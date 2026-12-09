@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/index.schema.json",
   "version": 1,
-  "generatedAt": "2026-12-08T20:36:44.4551801+00:00",
+  "generatedAt": "2026-12-09T11:04:21.5628248+00:00",
   "plugins": [
     "app.counttogether.counttogether-macro-deck-plugin",
     "com.alexand7e.claude-usage",
@@ -31,6 +31,7 @@
     "com.kickfireice.wavelink-bridge",
     "com.knowledgezip.mixalune-control",
     "com.m-hume.windsurf-gauges",
+    "com.molicherry.feishin-support",
     "com.multidisplayvcp.client",
     "com.mutedeck.mutedeck",
     "com.pyflat.device-battery-info",
