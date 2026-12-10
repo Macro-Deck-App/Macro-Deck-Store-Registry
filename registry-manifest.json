@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 218,
-  "generatedAt": "2026-12-10T20:54:43.5125691+00:00",
+  "sequence": 219,
+  "generatedAt": "2026-12-10T20:55:29.0807142+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -2446,7 +2446,7 @@
     },
     {
       "path": "plugins/com.pyflat.system-hotkeys/manifest.json",
-      "sha256": "a0cffea0c96ee9028e4ad0c1fe7b37098141609e3a0082d5f0b721d294512ca1",
+      "sha256": "f393dd725ad7248790645403eda32372737c273ec6034a5e8c95cc6ce0d1196c",
       "size": 800
     },
     {
@@ -2527,6 +2527,26 @@
     {
       "path": "plugins/com.pyflat.system-hotkeys/versions/1.1.0/manifest.json",
       "sha256": "2746103b3dff420f356a7f91b9358fec250370866f977d3d912647678b13eee5",
+      "size": 1861
+    },
+    {
+      "path": "plugins/com.pyflat.system-hotkeys/versions/1.1.1/changelog.md",
+      "sha256": "8c5c3c4d9d44f5d6bb96e4c998e26f2b8cfbcf5a90d05407a4e6d43a2828e4cc",
+      "size": 324
+    },
+    {
+      "path": "plugins/com.pyflat.system-hotkeys/versions/1.1.1/dependencies.json",
+      "sha256": "a6ae163a15d0612d65e60e1bc9cd3f9fed0c3a4bb4e19ea079d34f3fc4f28120",
+      "size": 1666
+    },
+    {
+      "path": "plugins/com.pyflat.system-hotkeys/versions/1.1.1/description.md",
+      "sha256": "d243a2afa337b1c74ccd3becf830409eb2fda026cf244aa823b06f88bf92f52f",
+      "size": 4461
+    },
+    {
+      "path": "plugins/com.pyflat.system-hotkeys/versions/1.1.1/manifest.json",
+      "sha256": "7d5966d12cce15ad264ecb15b0ef372a63fd25c03db459bbad278cff8c1bb85a",
       "size": 1861
     },
     {
