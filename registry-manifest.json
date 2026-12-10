@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 219,
-  "generatedAt": "2026-12-10T20:55:29.0807142+00:00",
+  "sequence": 220,
+  "generatedAt": "2026-12-10T22:44:54.4156455+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -1361,7 +1361,7 @@
     },
     {
       "path": "plugins/com.itaimarom.ip-camera/manifest.json",
-      "sha256": "3015ef8b1c6f952c5875c0f26e0d348c6ae90099f782c9e45635a8be917aa507",
+      "sha256": "49b52a21f3b97a1735759ea5607a0e202d4721a4346c58c3dbfbc35e3c510557",
       "size": 869
     },
     {
@@ -1463,6 +1463,26 @@
       "path": "plugins/com.itaimarom.ip-camera/versions/1.5.5/manifest.json",
       "sha256": "a210f596592d17df6fb13f9e9cd881f85443da4b7959f7052a475fe8407745ad",
       "size": 2531
+    },
+    {
+      "path": "plugins/com.itaimarom.ip-camera/versions/1.6.5/changelog.md",
+      "sha256": "28bee3de508166213a2e80c25f5215c188f0aeeb79d31c9cd47f1ad0499ebedd",
+      "size": 1474
+    },
+    {
+      "path": "plugins/com.itaimarom.ip-camera/versions/1.6.5/dependencies.json",
+      "sha256": "eabf7de989d29170068ce3e2f7db5acda7451adaf0dfbfa47abf197550c43812",
+      "size": 1666
+    },
+    {
+      "path": "plugins/com.itaimarom.ip-camera/versions/1.6.5/description.md",
+      "sha256": "6525ac254dfe1e23ff64d843734f4a81d8f4269f6a6bd663bfd6291f377d446d",
+      "size": 20434
+    },
+    {
+      "path": "plugins/com.itaimarom.ip-camera/versions/1.6.5/manifest.json",
+      "sha256": "3b9515bc5aa7c3a6be6e9d59c3245d77df436a4a24e645be70c760d175ffa556",
+      "size": 2532
     },
     {
       "path": "plugins/com.itaimarom.libre-hardware-monitor/manifest.json",
