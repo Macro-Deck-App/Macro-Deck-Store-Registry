@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 220,
-  "generatedAt": "2026-12-10T22:44:54.4156455+00:00",
+  "sequence": 221,
+  "generatedAt": "2026-12-12T08:29:12.075423+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -3746,8 +3746,8 @@
     },
     {
       "path": "plugins/dev.neonluminati.weatherzone/manifest.json",
-      "sha256": "46ec80a2d1535cd8606a8bbd0676f15732d74e3dcdc7ca837b5334c06021bcc3",
-      "size": 689
+      "sha256": "fec1c2d6704bf8d8c8e57994eb5ee3fc2ae7c1640395557e6d155294475254d1",
+      "size": 706
     },
     {
       "path": "plugins/dev.neonluminati.weatherzone/versions/1.0.5/changelog.md",
@@ -3768,6 +3768,26 @@
       "path": "plugins/dev.neonluminati.weatherzone/versions/1.0.5/manifest.json",
       "sha256": "f74d3857a21258570c5ef3f70bfad0be13e542b2cb81f1c356696ec232e3d1f8",
       "size": 1533
+    },
+    {
+      "path": "plugins/dev.neonluminati.weatherzone/versions/1.0.6/changelog.md",
+      "sha256": "e23cc2f0121c2c56383442e12a0f3164f5e28f8cd645a31778ab78446651872d",
+      "size": 232
+    },
+    {
+      "path": "plugins/dev.neonluminati.weatherzone/versions/1.0.6/dependencies.json",
+      "sha256": "49832cc015d7d7b2dfcfa9eca6d70e5123fc082706e1f33a0bfbe0854479182c",
+      "size": 2235
+    },
+    {
+      "path": "plugins/dev.neonluminati.weatherzone/versions/1.0.6/description.md",
+      "sha256": "633c4f9010a7d45acaa038fef09f24dee87bb018be774ec3071544d45dec2805",
+      "size": 1809
+    },
+    {
+      "path": "plugins/dev.neonluminati.weatherzone/versions/1.0.6/manifest.json",
+      "sha256": "b58b3f188dcdda93b137e1071048f3f99307c254922a3881ddb8a7c6ad5a8403",
+      "size": 1534
     },
     {
       "path": "plugins/net.ziopuzzle.custombutton/manifest.json",

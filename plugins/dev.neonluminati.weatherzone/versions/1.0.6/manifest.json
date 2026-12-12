@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/dev.neonluminati.weatherzone/1.0.6/dev.neonluminati.weatherzone-v1.0.6.macroDeckPlugin",
+  "sha256": "807cc2cd87da7cb097220ad5b9c1aaa1b5873fb7937803884bbbcf23bdf3a210",
+  "size": 38437834,
+  "uploadedAt": "2026-12-11T23:06:36.639654+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/dev.neonluminati.weatherzone/assets/3f3ba8f381be11d3-3f3ba8f381be11d373b5027dac7c2a525edbd2b44cd9f4caf1b8824559c5af81.svg",
+      "sha256": "3f3ba8f381be11d373b5027dac7c2a525edbd2b44cd9f4caf1b8824559c5af81",
+      "size": 267,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/dev.neonluminati.weatherzone/assets/34fb5964566fdcf8-34fb5964566fdcf89308fd5602f7917b8a26813d42c779b484296329d088fa08.png",
+        "sha256": "34fb5964566fdcf89308fd5602f7917b8a26813d42c779b484296329d088fa08",
+        "size": 41412,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/dev.neonluminati.weatherzone/assets/d26c1f269589b7ef-d26c1f269589b7ef2467b7abf49323fdc1f02d35f655a6812a2cb6ee666c61f1.png",
+        "sha256": "d26c1f269589b7ef2467b7abf49323fdc1f02d35f655a6812a2cb6ee666c61f1",
+        "size": 444319,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.0.6",
+    "commit": "57f27012a9658fcbdda1e8ec8bc17c844a983877"
+  }
+}

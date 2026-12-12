@@ -1,0 +1,1 @@
+Add Linux (`linux-x64`) beside Windows (`win-x64`). Radar frames are drawn with SkiaSharp so both systems get the same loop, zoom, and lightning heat map. README and plugin description now say the package runs on Windows and Linux.
