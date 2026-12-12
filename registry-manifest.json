@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 221,
-  "generatedAt": "2026-12-12T08:29:12.075423+00:00",
+  "sequence": 222,
+  "generatedAt": "2026-12-12T19:48:57.6224825+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -2571,7 +2571,7 @@
     },
     {
       "path": "plugins/com.pyflat.system-media/manifest.json",
-      "sha256": "d3349d5a4ad854cf6fd5dca72f04fbf11953bac0637a23810c395cbddb05f283",
+      "sha256": "b0ac57904c7c5648b1ce88182ae40c8d735e05adec281fc3c9e4a156887ca08a",
       "size": 861
     },
     {
@@ -2713,6 +2713,26 @@
       "path": "plugins/com.pyflat.system-media/versions/1.3.1/manifest.json",
       "sha256": "9a4ed7053d43cd0a897a6966a5fa021180e941cc38642877f2bec85ae314f117",
       "size": 1848
+    },
+    {
+      "path": "plugins/com.pyflat.system-media/versions/1.3.2/changelog.md",
+      "sha256": "d53ea0c364e43e504c51cca7ae9656e6241ef9a2c35a839647c7654e948880ed",
+      "size": 263
+    },
+    {
+      "path": "plugins/com.pyflat.system-media/versions/1.3.2/dependencies.json",
+      "sha256": "a9186453943f137c03142b5b10dbfa511e3b4eedd358f943f4e296f3d3b6bda0",
+      "size": 1821
+    },
+    {
+      "path": "plugins/com.pyflat.system-media/versions/1.3.2/description.md",
+      "sha256": "98aba83ca33dd9395fa0417573acda3d25adf20f928d79130ed16e89350f66cc",
+      "size": 5008
+    },
+    {
+      "path": "plugins/com.pyflat.system-media/versions/1.3.2/manifest.json",
+      "sha256": "a7435e20d38fe535aa91875a9b4fffa4cdcdf783741b6bdeee98fd8a296f6ca0",
+      "size": 1847
     },
     {
       "path": "plugins/com.sagiv1011.claude-usage-meter/manifest.json",
