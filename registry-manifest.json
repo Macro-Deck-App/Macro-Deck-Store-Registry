@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 226,
-  "generatedAt": "2026-12-14T17:00:24.2502505+00:00",
+  "sequence": 227,
+  "generatedAt": "2026-12-14T17:00:44.6969735+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -3706,7 +3706,7 @@
     },
     {
       "path": "plugins/com.willianquintino.super-productivity/versions/1.0.0/manifest.json",
-      "sha256": "ae76a224868efa525f6b4c04f454a8851798756330558ff855750542b1201fc2",
+      "sha256": "9b8b6d1f669e762487f8ee1ab03bbcb5dcec4cc7309f005c730bfe31b85ec87b",
       "size": 2297
     },
     {
