@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "SoundDropper",
+  "id": "com.labtopiafarms.sounddropper",
+  "latestVersion": "1.2.2",
+  "description": "Plays or loops sound files from your system",
+  "publisher": "Labtopia Farms",
+  "repository": "https://github.com/TheTikiBarge/sounddropper",
+  "license": "MIT",
+  "createdAt": "2026-12-14T17:00:24.238503+00:00",
+  "updatedAt": "2026-12-14T17:00:24.238503+00:00",
+  "supportedRids": [
+    "linux-x64"
+  ],
+  "tags": [
+    "music",
+    "streaming",
+    "soundboard",
+    "sfx"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": true
+  }
+}

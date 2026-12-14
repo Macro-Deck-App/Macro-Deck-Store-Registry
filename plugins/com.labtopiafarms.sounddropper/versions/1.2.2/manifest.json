@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.labtopiafarms.sounddropper/1.2.2/com.labtopiafarms.sounddropper-v1.2.2.macroDeckPlugin",
+  "sha256": "7c69b5c5ebd5d7cf8221374e5a73fc625c812d0f1f4b961a025f24fed1e3e3df",
+  "size": 1295275,
+  "uploadedAt": "2026-12-14T14:53:52.450683+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.labtopiafarms.sounddropper/assets/3348f25c9ad176bc-3348f25c9ad176bc11e5abac92a3c746ad14bb497db54f6d21f3af1bb5fec9b5.png",
+      "sha256": "3348f25c9ad176bc11e5abac92a3c746ad14bb497db54f6d21f3af1bb5fec9b5",
+      "size": 95779,
+      "contentType": "image/png"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.labtopiafarms.sounddropper/assets/a13168fee30f3128-a13168fee30f3128807ca9c19dd82826a6ca151268851f365ea7cbdb21feea31.png",
+        "sha256": "a13168fee30f3128807ca9c19dd82826a6ca151268851f365ea7cbdb21feea31",
+        "size": 106871,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.labtopiafarms.sounddropper/assets/70c029bbbb33bacf-70c029bbbb33bacf396e2c40cd9522838b25ff13afdabf101fb271961afe351c.png",
+        "sha256": "70c029bbbb33bacf396e2c40cd9522838b25ff13afdabf101fb271961afe351c",
+        "size": 93831,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.labtopiafarms.sounddropper/assets/bfb8ccd9d101a0a5-bfb8ccd9d101a0a527423fb7ca1194b19207819d95eb0103110cdadc702f6895.png",
+        "sha256": "bfb8ccd9d101a0a527423fb7ca1194b19207819d95eb0103110cdadc702f6895",
+        "size": 117226,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.labtopiafarms.sounddropper/assets/29fabfea03399592-29fabfea03399592a3653e70f46edf107cbdcf644dcf1d32b6729b49fb82755b.png",
+        "sha256": "29fabfea03399592a3653e70f46edf107cbdcf644dcf1d32b6729b49fb82755b",
+        "size": 192182,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.2.2",
+    "commit": "f49cc3b45584d03a711e729c4a85592caa1bab51"
+  }
+}

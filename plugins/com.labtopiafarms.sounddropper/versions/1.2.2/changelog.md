@@ -1,0 +1,3 @@
+- README: add the Open in the Macro Deck Store badge
+- README: note that the SoundDropper virtual audio device stays until PipeWire restarts
+- No changes to the plugin code

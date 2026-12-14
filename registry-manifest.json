@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 225,
-  "generatedAt": "2026-12-14T08:13:30.6997353+00:00",
+  "sequence": 226,
+  "generatedAt": "2026-12-14T17:00:24.2502505+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -187,6 +187,16 @@
     {
       "path": "certificates/cert_7fdc410881e5a1181452d677e9950281.sig",
       "sha256": "fd33aed4408d32f0ea255fcaf3d6031098fd66a2b51aa4775c16870f05ba7da5",
+      "size": 89
+    },
+    {
+      "path": "certificates/cert_802602403fc35cf07e7e7de9ff90b64a.json",
+      "sha256": "f3174de6e066ff80a490ceb7bf62f6afdc6ff39f507c54dbe1a296c356d57f6f",
+      "size": 631
+    },
+    {
+      "path": "certificates/cert_802602403fc35cf07e7e7de9ff90b64a.sig",
+      "sha256": "caccfe73aba72b74ef6ee497523008e7b5923ad53811241eea171e1d73817d9d",
       "size": 89
     },
     {
@@ -541,8 +551,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "2352ca1bf0760f68b37575594b9c19f12a7ce8fb698a4c0a0ef20954ec71be7a",
-      "size": 2473
+      "sha256": "ca4918f7748c463700439e81220f9967b15481046aff8c1bbaccaae3b49f49cc",
+      "size": 2510
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -2023,6 +2033,31 @@
       "path": "plugins/com.knowledgezip.mixalune-control/versions/0.2.1/manifest.json",
       "sha256": "cdd1ce8e52bcdb94c95971da58b988b76eb9c7091b3e141b3b22d2e16bec25fc",
       "size": 1906
+    },
+    {
+      "path": "plugins/com.labtopiafarms.sounddropper/manifest.json",
+      "sha256": "0e33e7d1c591826e9d58b2037ab3d5dd4349ee90ab2156ba679c597ad66ff09c",
+      "size": 668
+    },
+    {
+      "path": "plugins/com.labtopiafarms.sounddropper/versions/1.2.2/changelog.md",
+      "sha256": "8c8f1619b4e632ab238910e30ba80d6bb5b685e74dcaf0eb889b774a20587038",
+      "size": 173
+    },
+    {
+      "path": "plugins/com.labtopiafarms.sounddropper/versions/1.2.2/dependencies.json",
+      "sha256": "a5812436c71ee5ef1b50af782186cc3164e84516dc8c4d42e5d0e0ca70e6b160",
+      "size": 1666
+    },
+    {
+      "path": "plugins/com.labtopiafarms.sounddropper/versions/1.2.2/description.md",
+      "sha256": "ddaf9cf0b30708b915b3e363e17a3c2ea7f367fcfca741eed8623815a3fadd1a",
+      "size": 2149
+    },
+    {
+      "path": "plugins/com.labtopiafarms.sounddropper/versions/1.2.2/manifest.json",
+      "sha256": "9ee70dcec96f793ad2189c1c6327836963be10ae02af472c6abd7ce90a90155d",
+      "size": 2232
     },
     {
       "path": "plugins/com.m-hume.windsurf-gauges/manifest.json",
