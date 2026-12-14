@@ -1,0 +1,3 @@
+- Virtual Device: XY Pad Added
+- Both MIDI Fader and XY Pad are now available as widgets on any MD page
+- Ableton Live: Added a dedicated profile with track buttons

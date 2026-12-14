@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 227,
-  "generatedAt": "2026-12-14T17:00:44.6969735+00:00",
+  "sequence": 228,
+  "generatedAt": "2026-12-14T19:13:10.0168024+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -3096,7 +3096,7 @@
     },
     {
       "path": "plugins/com.sarti2004.midi-router/manifest.json",
-      "sha256": "325fe0725a963a25c6d13533a3689b2c09ae10b5a86362ab93803ac25c886dd1",
+      "sha256": "8dda5c3c6b238aa03ca5d60abd1d43a8a6e9f21083dffd928e5310c6153eb7f1",
       "size": 706
     },
     {
@@ -3177,6 +3177,26 @@
     {
       "path": "plugins/com.sarti2004.midi-router/versions/0.5.1/manifest.json",
       "sha256": "644c032c6de2d236beeb155770a8c24d13191742e42e6a9ecd6c15aea303a935",
+      "size": 1855
+    },
+    {
+      "path": "plugins/com.sarti2004.midi-router/versions/0.5.2/changelog.md",
+      "sha256": "361fcf8424fcb87f89a900076a89e37e5506312765fad628377e146aaa11be4b",
+      "size": 165
+    },
+    {
+      "path": "plugins/com.sarti2004.midi-router/versions/0.5.2/dependencies.json",
+      "sha256": "4849e45b1467c8c363daced9d48fa8729438bff2c393ed86bb1874c259f8643f",
+      "size": 1860
+    },
+    {
+      "path": "plugins/com.sarti2004.midi-router/versions/0.5.2/description.md",
+      "sha256": "174182d5c920bb5e905681a2cf26c57ed8e7ac7e174c1506e8d50ea554575679",
+      "size": 6926
+    },
+    {
+      "path": "plugins/com.sarti2004.midi-router/versions/0.5.2/manifest.json",
+      "sha256": "48daa337e13e64b073864a66deb57b9ff70f556a73f608e97004a4b40693abea",
       "size": 1855
     },
     {
