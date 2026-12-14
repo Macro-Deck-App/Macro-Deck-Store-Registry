@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "Super Productivity Integration",
+  "id": "com.willianquintino.super-productivity",
+  "latestVersion": "1.0.0",
+  "description": "View and manage Super Productivity tasks, time tracking, and focus timer directly from Macro Deck 3.",
+  "publisher": "Pixel-Eucaristico",
+  "repository": "https://github.com/Pixel-Eucaristico/super-productivity-macro-deck",
+  "homepage": "https://github.com/Pixel-Eucaristico",
+  "additionalLinks": [
+    {
+      "type": "donate",
+      "url": "https://ko-fi.com/willianquintino33618"
+    },
+    {
+      "type": "custom",
+      "url": "https://github.com/sponsors/WillianQuintino",
+      "label": "GitHub Sponsors"
+    }
+  ],
+  "license": "MIT",
+  "createdAt": "2026-12-14T08:13:30.6865229+00:00",
+  "updatedAt": "2026-12-14T08:13:30.6865229+00:00",
+  "supportedRids": [
+    "linux-x64",
+    "osx-arm64",
+    "win-x64"
+  ],
+  "tags": [
+    "productivity",
+    "utilities",
+    "super-productivity",
+    "tasks",
+    "todo",
+    "pomodoro",
+    "time-tracking",
+    "focus-timer"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": true
+  }
+}

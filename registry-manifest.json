@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 224,
-  "generatedAt": "2026-12-14T07:19:49.1832331+00:00",
+  "sequence": 225,
+  "generatedAt": "2026-12-14T08:13:30.6997353+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -290,6 +290,16 @@
       "size": 89
     },
     {
+      "path": "certificates/cert_a5a4bc04c2f4f0edfb4db2f0dd88d34e.json",
+      "sha256": "0d5865df633037d9ad165a9f77e3d85b2882baaeee524497e7bc8285754771a4",
+      "size": 660
+    },
+    {
+      "path": "certificates/cert_a5a4bc04c2f4f0edfb4db2f0dd88d34e.sig",
+      "sha256": "b1204a6feb01e4e4168b1253a7d25c3cadc72e60080d895436e97e26599a51f4",
+      "size": 89
+    },
+    {
       "path": "certificates/cert_a7cbe69a2f7c06c17e19c41472e2d996.json",
       "sha256": "24a1ef98d6a0b6f58b583621655392e2611501203aaf6a27ad248226e6393622",
       "size": 576
@@ -531,8 +541,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "9db0e4df9e58ef15e8815aee941763958eae9755ff73e38e659daa5c6003d6d9",
-      "size": 2427
+      "sha256": "2352ca1bf0760f68b37575594b9c19f12a7ce8fb698a4c0a0ef20954ec71be7a",
+      "size": 2473
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -3638,6 +3648,31 @@
       "path": "plugins/com.tabsik12.tuya-control/versions/1.0.7/manifest.json",
       "sha256": "7b5e441565225155d08b4950c67155036ac824f8cbb60d3f7f7058d61d321a31",
       "size": 1517
+    },
+    {
+      "path": "plugins/com.willianquintino.super-productivity/manifest.json",
+      "sha256": "cb268ef14f750a81ccffae980a4ef9910703cf6df8e0541aea0aea7f5a351573",
+      "size": 1197
+    },
+    {
+      "path": "plugins/com.willianquintino.super-productivity/versions/1.0.0/changelog.md",
+      "sha256": "ee2ce53e6afdc6f5169ba28c4a7443f6c1fb29a49dfb67d47cb4b952ca05160d",
+      "size": 397
+    },
+    {
+      "path": "plugins/com.willianquintino.super-productivity/versions/1.0.0/dependencies.json",
+      "sha256": "ef410b85fd91e5f27e2bd37869706f8d42b5e9f6d8f0acc13d55488ecc8bb5ab",
+      "size": 1742
+    },
+    {
+      "path": "plugins/com.willianquintino.super-productivity/versions/1.0.0/description.md",
+      "sha256": "5e982b44a752eb946f08243576c6264e444d47a812bc93da7af5a7a59484b780",
+      "size": 9654
+    },
+    {
+      "path": "plugins/com.willianquintino.super-productivity/versions/1.0.0/manifest.json",
+      "sha256": "ae76a224868efa525f6b4c04f454a8851798756330558ff855750542b1201fc2",
+      "size": 2297
     },
     {
       "path": "plugins/com.yussefabdelwahab.comfyui-job-monitor/manifest.json",
