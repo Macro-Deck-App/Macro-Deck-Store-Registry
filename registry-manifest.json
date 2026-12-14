@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 223,
-  "generatedAt": "2026-12-12T21:16:35.3271457+00:00",
+  "sequence": 224,
+  "generatedAt": "2026-12-14T07:19:49.1832331+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -611,8 +611,8 @@
     },
     {
       "path": "plugins/com.cjhackeryt.hwinfodeck/manifest.json",
-      "sha256": "f45fbc0be2a36ea7030249212d1225c729f36c4fbd339d1edac8827e8a16cb46",
-      "size": 760
+      "sha256": "166d35de3f91f51309db15585ec2c13b9305896e74ff2062d9873ac77598713d",
+      "size": 763
     },
     {
       "path": "plugins/com.cjhackeryt.hwinfodeck/versions/1.0.1/changelog.md",
@@ -693,6 +693,26 @@
       "path": "plugins/com.cjhackeryt.hwinfodeck/versions/1.0.6/manifest.json",
       "sha256": "33c94eef89ab844d837b3dd51f99c742b82a4011c2f707a3567e4f464e0788b6",
       "size": 1518
+    },
+    {
+      "path": "plugins/com.cjhackeryt.hwinfodeck/versions/26.12.13/changelog.md",
+      "sha256": "0499b704a02ff12df27a548ce61c306a403c89a8fbe533e839dd3a9086472635",
+      "size": 326
+    },
+    {
+      "path": "plugins/com.cjhackeryt.hwinfodeck/versions/26.12.13/dependencies.json",
+      "sha256": "ef410b85fd91e5f27e2bd37869706f8d42b5e9f6d8f0acc13d55488ecc8bb5ab",
+      "size": 1742
+    },
+    {
+      "path": "plugins/com.cjhackeryt.hwinfodeck/versions/26.12.13/description.md",
+      "sha256": "1adfd73cd08e118d5191bbae0ee65bbe0574a24543cc300d3bf8e1e68ec38aab",
+      "size": 7315
+    },
+    {
+      "path": "plugins/com.cjhackeryt.hwinfodeck/versions/26.12.13/manifest.json",
+      "sha256": "c3a9bb13e7b473fa8fa6db8598170f9fbe986e1343cabb7634101469333895d2",
+      "size": 1527
     },
     {
       "path": "plugins/com.cjhackeryt.screenxdeck/manifest.json",
