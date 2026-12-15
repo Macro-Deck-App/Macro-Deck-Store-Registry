@@ -1,0 +1,1 @@
+Fixes the task list modal layout on tall dialogs such as tablets: the Today, Open and Completed tab labels and the quick-add Today button are now vertically centered instead of sitting at the top and spilling out of their pill.

@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 228,
-  "generatedAt": "2026-12-14T19:13:10.0168024+00:00",
+  "sequence": 229,
+  "generatedAt": "2026-12-15T17:01:31.8868024+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -3706,8 +3706,8 @@
     },
     {
       "path": "plugins/com.willianquintino.super-productivity/manifest.json",
-      "sha256": "cb268ef14f750a81ccffae980a4ef9910703cf6df8e0541aea0aea7f5a351573",
-      "size": 1197
+      "sha256": "fc6a1b1a83bc58741499d113aff050d8b9021bd0ffbad04106c3e048f52534ae",
+      "size": 1196
     },
     {
       "path": "plugins/com.willianquintino.super-productivity/versions/1.0.0/changelog.md",
@@ -3728,6 +3728,26 @@
       "path": "plugins/com.willianquintino.super-productivity/versions/1.0.0/manifest.json",
       "sha256": "9b8b6d1f669e762487f8ee1ab03bbcb5dcec4cc7309f005c730bfe31b85ec87b",
       "size": 2297
+    },
+    {
+      "path": "plugins/com.willianquintino.super-productivity/versions/1.0.1/changelog.md",
+      "sha256": "6fdbd50455dc0fc5df1d9777272a75ef5ef989aafa67683a0c83bc8dd6a68dff",
+      "size": 228
+    },
+    {
+      "path": "plugins/com.willianquintino.super-productivity/versions/1.0.1/dependencies.json",
+      "sha256": "ef410b85fd91e5f27e2bd37869706f8d42b5e9f6d8f0acc13d55488ecc8bb5ab",
+      "size": 1742
+    },
+    {
+      "path": "plugins/com.willianquintino.super-productivity/versions/1.0.1/description.md",
+      "sha256": "5e982b44a752eb946f08243576c6264e444d47a812bc93da7af5a7a59484b780",
+      "size": 9654
+    },
+    {
+      "path": "plugins/com.willianquintino.super-productivity/versions/1.0.1/manifest.json",
+      "sha256": "fc0a24acb0650d30f41a95bd97a95d6ce1f9825c26beddc828f9327f9e530be0",
+      "size": 2296
     },
     {
       "path": "plugins/com.yussefabdelwahab.comfyui-job-monitor/manifest.json",

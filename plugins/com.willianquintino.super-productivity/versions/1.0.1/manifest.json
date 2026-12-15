@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.willianquintino.super-productivity/1.0.1/com.willianquintino.super-productivity-v1.0.1.macroDeckPlugin",
+  "sha256": "27c27330271ae08a930d2d59b3566ac654d1ac13700779e65e6c729457bcfbe3",
+  "size": 3634975,
+  "uploadedAt": "2026-12-15T12:28:04.766319+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.willianquintino.super-productivity/assets/470ce185b5c8772d-470ce185b5c8772d47244f0e02f1b63b954a427442ddc739d7433393ba068688.svg",
+      "sha256": "470ce185b5c8772d47244f0e02f1b63b954a427442ddc739d7433393ba068688",
+      "size": 1664,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.willianquintino.super-productivity/assets/410b1cb43d523c97-410b1cb43d523c973d46c0a15708e24cc5bbcd7bda022e84ea8bad21eec447df.png",
+        "sha256": "410b1cb43d523c973d46c0a15708e24cc5bbcd7bda022e84ea8bad21eec447df",
+        "size": 394762,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.willianquintino.super-productivity/assets/9adc286b430fe747-9adc286b430fe747e2b71cc90879fcbab021e3a2806a28d1471788dade91a9e3.png",
+        "sha256": "9adc286b430fe747e2b71cc90879fcbab021e3a2806a28d1471788dade91a9e3",
+        "size": 428350,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.willianquintino.super-productivity/assets/c93e394af6e8f2f4-c93e394af6e8f2f41e47941ec043cedbc7d1296c753650b56191010d0c6fd6c4.png",
+        "sha256": "c93e394af6e8f2f41e47941ec043cedbc7d1296c753650b56191010d0c6fd6c4",
+        "size": 327283,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.willianquintino.super-productivity/assets/abafc0d8d3b43833-abafc0d8d3b43833cc0877bb51ba20583264deacb013b039466511309a9281e8.png",
+        "sha256": "abafc0d8d3b43833cc0877bb51ba20583264deacb013b039466511309a9281e8",
+        "size": 440300,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "1.0.1",
+    "commit": "a9a8ab4bff4d3171763252b7fa5a360cb5eadbd3"
+  }
+}
