@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/index.schema.json",
   "version": 1,
-  "generatedAt": "2026-12-15T17:24:24.1256419+00:00",
+  "generatedAt": "2026-12-15T18:43:56.4881941+00:00",
   "plugins": [
     "app.counttogether.counttogether-macro-deck-plugin",
     "com.alexand7e.claude-usage",
@@ -41,6 +41,7 @@
     "com.pyflat.system-media",
     "com.sagiv1011.claude-usage-meter",
     "com.sarti2004.dorideck",
+    "com.sarti2004.ecledeck",
     "com.sarti2004.metronome",
     "com.sarti2004.midi-router",
     "com.sertaycil.discord-soundboard",

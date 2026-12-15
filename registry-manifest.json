@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 230,
-  "generatedAt": "2026-12-15T17:24:24.1321377+00:00",
+  "sequence": 231,
+  "generatedAt": "2026-12-15T18:43:56.4925482+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -561,8 +561,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "e1efb44ca41fef5a8547b4c398c3ba9f5a999c869f92c9a916d52ac191bee170",
-      "size": 2565
+      "sha256": "5bfa24fcde2740c21946ed833c0af5990366e5ee12f65040e28508a40d7676d1",
+      "size": 2595
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -3058,6 +3058,31 @@
       "path": "plugins/com.sarti2004.dorideck/versions/1.6.0/manifest.json",
       "sha256": "85dd95f180ecd5d81395967d5e562ca57a47a9c9279e6ca38ce453a996440bc7",
       "size": 2519
+    },
+    {
+      "path": "plugins/com.sarti2004.ecledeck/manifest.json",
+      "sha256": "34b0440df4852451fd0f671d4c4360523149b318cdd77f235d29bf7c135afae2",
+      "size": 716
+    },
+    {
+      "path": "plugins/com.sarti2004.ecledeck/versions/0.1.0/changelog.md",
+      "sha256": "dd95d5e454acab6de1ab307a5f160f3dd42287e087fa4a02c455b1935f84c5e0",
+      "size": 14
+    },
+    {
+      "path": "plugins/com.sarti2004.ecledeck/versions/0.1.0/dependencies.json",
+      "sha256": "8acda1a07cbbed95a25e20c6c6fb06cbbb52504d30ef34574a4eab3aba86dd74",
+      "size": 1704
+    },
+    {
+      "path": "plugins/com.sarti2004.ecledeck/versions/0.1.0/description.md",
+      "sha256": "7ffaf9f1d3484523866a5e4e962df6736bde9d3354baea77693a1ef50fa477a9",
+      "size": 2090
+    },
+    {
+      "path": "plugins/com.sarti2004.ecledeck/versions/0.1.0/manifest.json",
+      "sha256": "c3e355da6973c319a531c5c64cccecbc2bfb3be49f88617d9c614bcb8bc18c78",
+      "size": 2177
     },
     {
       "path": "plugins/com.sarti2004.metronome/manifest.json",

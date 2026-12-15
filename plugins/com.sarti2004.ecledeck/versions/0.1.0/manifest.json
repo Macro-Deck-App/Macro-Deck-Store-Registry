@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.ecledeck/0.1.0/com.sarti2004.ecledeck-v0.1.0.macroDeckPlugin",
+  "sha256": "494ffa13412d866c00cec13f8305437b5c86dd688d7de322fde50f73b8b769da",
+  "size": 2374879,
+  "uploadedAt": "2026-12-15T18:25:47.792433+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.ecledeck/assets/5ac874193c5d5feb-5ac874193c5d5feb08994eedcc4bc54abed24d49706a24175fa7f15eca5559b0.png",
+      "sha256": "5ac874193c5d5feb08994eedcc4bc54abed24d49706a24175fa7f15eca5559b0",
+      "size": 18144,
+      "contentType": "image/png"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.ecledeck/assets/2abe52cd81bdcf56-2abe52cd81bdcf56948e47d65d07169a4f07569a62b6e3c84d2152ce96ac46b2.png",
+        "sha256": "2abe52cd81bdcf56948e47d65d07169a4f07569a62b6e3c84d2152ce96ac46b2",
+        "size": 173377,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.ecledeck/assets/d074f95b0fa03ade-d074f95b0fa03ade4148b5c1ed87f1c8f21ec2a22efa9345983e8030dc24e512.png",
+        "sha256": "d074f95b0fa03ade4148b5c1ed87f1c8f21ec2a22efa9345983e8030dc24e512",
+        "size": 344720,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.ecledeck/assets/7005f3a72b0cdb47-7005f3a72b0cdb4788761846468a13dfd1153c70415d47a4445c826fe304a1aa.png",
+        "sha256": "7005f3a72b0cdb4788761846468a13dfd1153c70415d47a4445c826fe304a1aa",
+        "size": 121203,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.ecledeck/assets/d0d1a2f0e64adf14-d0d1a2f0e64adf1401be1dcb8a5b657bd7cec3be365e1e132c0e84bcd2f427d8.png",
+        "sha256": "d0d1a2f0e64adf1401be1dcb8a5b657bd7cec3be365e1e132c0e84bcd2f427d8",
+        "size": 382608,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v0.1.0",
+    "commit": "cd6b14ecf5e150e61bb249aa471f6e3028d73b0c"
+  }
+}
