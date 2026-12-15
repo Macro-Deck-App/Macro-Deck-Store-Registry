@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/io.github.murciasindicatolibre.desktop-overlay/0.1.0-beta.4/io.github.murciasindicatolibre.desktop-overlay-v0.1.0-beta.4.macroDeckPlugin",
+  "sha256": "ea7d0dd5cbabb246d3eb6c19f58acd3c9f13ae161864d179220e5b50610bd4dc",
+  "size": 1600009,
+  "uploadedAt": "2026-12-14T20:33:58.090738+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/io.github.murciasindicatolibre.desktop-overlay/assets/dbd22f009ce226cd-dbd22f009ce226cdca5c87b0270f8b606fa76ec2f17b062aef2c82b6f15189db.svg",
+      "sha256": "dbd22f009ce226cdca5c87b0270f8b606fa76ec2f17b062aef2c82b6f15189db",
+      "size": 468,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/io.github.murciasindicatolibre.desktop-overlay/assets/7f6d5dd195ba101b-7f6d5dd195ba101bfd0e25a6e38f1741c9ae8a7221bd1430b1295c8fce26e83f.png",
+        "sha256": "7f6d5dd195ba101bfd0e25a6e38f1741c9ae8a7221bd1430b1295c8fce26e83f",
+        "size": 95312,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v0.1.0-beta.4",
+    "commit": "3f4d956c9752e82263cbfcb354750cf3cc5b0ff5"
+  }
+}

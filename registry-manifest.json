@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 229,
-  "generatedAt": "2026-12-15T17:01:31.8868024+00:00",
+  "sequence": 230,
+  "generatedAt": "2026-12-15T17:24:24.1321377+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -47,6 +47,16 @@
     {
       "path": "certificates/cert_093117736228b159c875edfe1782f273.sig",
       "sha256": "3e27c72780d6c07ca6bfff014b2a8c38d054f95cf82e9118e1679443c10d0dad",
+      "size": 89
+    },
+    {
+      "path": "certificates/cert_0e95e2f1bf83acefaa1599e99d1ac6de.json",
+      "sha256": "d4e063dbbd0bb5c31e917ad1e0dbcf4ee596a771749ed2a9b044f55d4ecc0f8f",
+      "size": 625
+    },
+    {
+      "path": "certificates/cert_0e95e2f1bf83acefaa1599e99d1ac6de.sig",
+      "sha256": "f46ca1efe853f010dd3c434b5a04bbed7682b2a8c98bf3b2fb8b96efd94ebc36",
       "size": 89
     },
     {
@@ -551,8 +561,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "ca4918f7748c463700439e81220f9967b15481046aff8c1bbaccaae3b49f49cc",
-      "size": 2510
+      "sha256": "e1efb44ca41fef5a8547b4c398c3ba9f5a999c869f92c9a916d52ac191bee170",
+      "size": 2565
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -3958,6 +3968,31 @@
       "path": "plugins/dev.neonluminati.weatherzone/versions/1.0.6/manifest.json",
       "sha256": "b58b3f188dcdda93b137e1071048f3f99307c254922a3881ddb8a7c6ad5a8403",
       "size": 1534
+    },
+    {
+      "path": "plugins/io.github.murciasindicatolibre.desktop-overlay/manifest.json",
+      "sha256": "14b92362fe932d0dc3da477050b2dfc69e59aad76c8a4a5709a0edc2d1c26d51",
+      "size": 775
+    },
+    {
+      "path": "plugins/io.github.murciasindicatolibre.desktop-overlay/versions/0.1.0-beta.4/changelog.md",
+      "sha256": "980234a7e2bd565d7609d808d7a1af39c6cc4bdd59e3baf909feaa3dd12428b3",
+      "size": 834
+    },
+    {
+      "path": "plugins/io.github.murciasindicatolibre.desktop-overlay/versions/0.1.0-beta.4/dependencies.json",
+      "sha256": "581c9eebe5c57dd90f06217cca4aa2f69d229d07f7269f5ff6bc66db5dbe36ff",
+      "size": 1835
+    },
+    {
+      "path": "plugins/io.github.murciasindicatolibre.desktop-overlay/versions/0.1.0-beta.4/description.md",
+      "sha256": "8f348b2d73e4bb6822685e13374bbd85e982a6ec679c9ffad730d9db2a38215b",
+      "size": 7631
+    },
+    {
+      "path": "plugins/io.github.murciasindicatolibre.desktop-overlay/versions/0.1.0-beta.4/manifest.json",
+      "sha256": "fc43c7af02ed2846f9fd966e2a652102538b0178000e9624a4340bddbf01db2f",
+      "size": 1280
     },
     {
       "path": "plugins/net.ziopuzzle.custombutton/manifest.json",

@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/index.schema.json",
   "version": 1,
-  "generatedAt": "2026-12-14T17:00:24.238503+00:00",
+  "generatedAt": "2026-12-15T17:24:24.1256419+00:00",
   "plugins": [
     "app.counttogether.counttogether-macro-deck-plugin",
     "com.alexand7e.claude-usage",
@@ -57,6 +57,7 @@
     "de.christianalpen.reaperdeck",
     "dev.neon.battery-widget",
     "dev.neonluminati.weatherzone",
+    "io.github.murciasindicatolibre.desktop-overlay",
     "net.ziopuzzle.custombutton",
     "pro.daneo.teamspeak3plugin"
   ],
