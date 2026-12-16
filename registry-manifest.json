@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 232,
-  "generatedAt": "2026-12-16T15:18:01.8748825+00:00",
+  "sequence": 233,
+  "generatedAt": "2026-12-16T21:29:22.6757825+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -3906,8 +3906,8 @@
     },
     {
       "path": "plugins/de.christianalpen.reaperdeck/manifest.json",
-      "sha256": "dc912676847d32383408ab52ca281534a071d9e5004b7564dc1faad7fee0ff6f",
-      "size": 878
+      "sha256": "a59836ff646a8a5f7328149aec8ef503bdace89a4a156628af98ac0a20a574b4",
+      "size": 913
     },
     {
       "path": "plugins/de.christianalpen.reaperdeck/versions/1.0.0/changelog.md",
@@ -3948,6 +3948,26 @@
       "path": "plugins/de.christianalpen.reaperdeck/versions/1.1.0/manifest.json",
       "sha256": "38528897a16e58c5679798aff3f0d639f7136c9ccfe1a635ac5910a7175269d1",
       "size": 1878
+    },
+    {
+      "path": "plugins/de.christianalpen.reaperdeck/versions/1.2.0/changelog.md",
+      "sha256": "923b7f8b4943b00ebed68174e8cacc81cde8a795870b632184a09530a2beb5f2",
+      "size": 228
+    },
+    {
+      "path": "plugins/de.christianalpen.reaperdeck/versions/1.2.0/dependencies.json",
+      "sha256": "690de0d5a213f78b3aed592b2099a5d8c4e32c989d39ff7bf19319e752be1337",
+      "size": 1590
+    },
+    {
+      "path": "plugins/de.christianalpen.reaperdeck/versions/1.2.0/description.md",
+      "sha256": "9634b9bb986199cede55e911b465c8ed702cca67fb3fac1251b1cc2ff9bb08d0",
+      "size": 5406
+    },
+    {
+      "path": "plugins/de.christianalpen.reaperdeck/versions/1.2.0/manifest.json",
+      "sha256": "266f7ff2686e945542d7083741007ebb30a3708f386a3dd646d985b23715ee3c",
+      "size": 2225
     },
     {
       "path": "plugins/dev.neon.battery-widget/manifest.json",
