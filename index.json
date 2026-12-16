@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/index.schema.json",
   "version": 1,
-  "generatedAt": "2026-12-15T18:43:56.4881941+00:00",
+  "generatedAt": "2026-12-16T15:18:01.8663156+00:00",
   "plugins": [
     "app.counttogether.counttogether-macro-deck-plugin",
     "com.alexand7e.claude-usage",
@@ -53,6 +53,7 @@
     "com.tabsik12.minecraft-macrolink",
     "com.tabsik12.tuya-control",
     "com.willianquintino.super-productivity",
+    "com.willianquintino.workspace-modes",
     "com.yussefabdelwahab.image-slideshow",
     "com.yussefabdelwahab.nvidia-smi-tool",
     "de.christianalpen.reaperdeck",

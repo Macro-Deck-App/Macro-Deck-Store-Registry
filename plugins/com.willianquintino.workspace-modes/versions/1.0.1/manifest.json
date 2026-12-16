@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.willianquintino.workspace-modes/1.0.1/com.willianquintino.workspace-modes-v1.0.1.macroDeckPlugin",
+  "sha256": "9b593682ccb19a936f7103a4c2492b69b63b1cd7a419dd80cea6b293c6c4015b",
+  "size": 3573086,
+  "uploadedAt": "2026-12-15T18:13:30.385041+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.willianquintino.workspace-modes/assets/bdffdaef52998689-bdffdaef52998689a5a15aa5b2552927fe02a9a4c8c3f4b1767a044dd28091c6.svg",
+      "sha256": "bdffdaef52998689a5a15aa5b2552927fe02a9a4c8c3f4b1767a044dd28091c6",
+      "size": 554,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.willianquintino.workspace-modes/assets/dffbe09cd1c4fb1a-dffbe09cd1c4fb1ad04f0c0d3529c8534f1a08af85c34f0d0d84f1a36d2e86ea.png",
+        "sha256": "dffbe09cd1c4fb1ad04f0c0d3529c8534f1a08af85c34f0d0d84f1a36d2e86ea",
+        "size": 426850,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.willianquintino.workspace-modes/assets/8378401b6567186c-8378401b6567186c260efee02826be8c1b600fe94d9df142a165883feb24f1f5.png",
+        "sha256": "8378401b6567186c260efee02826be8c1b600fe94d9df142a165883feb24f1f5",
+        "size": 363347,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.willianquintino.workspace-modes/assets/a7a271ebf20ad975-a7a271ebf20ad975154d2ad74b5764ed844a27fb5b6f6b0b51dc5dcfc11cea22.png",
+        "sha256": "a7a271ebf20ad975154d2ad74b5764ed844a27fb5b6f6b0b51dc5dcfc11cea22",
+        "size": 413574,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.willianquintino.workspace-modes/assets/365e27d1226848ee-365e27d1226848ee0d7a9b46057d4219b212338fbca90845acc4810c5e2c8cba.png",
+        "sha256": "365e27d1226848ee0d7a9b46057d4219b212338fbca90845acc4810c5e2c8cba",
+        "size": 398114,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.0.1",
+    "commit": "09b0961851967fae50408a17b29c23e6f8f63983"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "Workspace Modes",
+  "id": "com.willianquintino.workspace-modes",
+  "latestVersion": "1.0.1",
+  "description": "Switch work context in one press: open a mode\u0027s programs, close the others and show the active mode.",
+  "publisher": "Pixel-Eucaristico",
+  "repository": "https://github.com/Pixel-Eucaristico/workspace-modes",
+  "homepage": "https://github.com/Pixel-Eucaristico",
+  "additionalLinks": [
+    {
+      "type": "donate",
+      "url": "https://ko-fi.com/willianquintino33618"
+    },
+    {
+      "type": "custom",
+      "url": "https://github.com/sponsors/WillianQuintino",
+      "label": "GitHub Sponsors"
+    }
+  ],
+  "license": "MIT",
+  "createdAt": "2026-12-16T15:18:01.8663156+00:00",
+  "updatedAt": "2026-12-16T15:18:01.8663156+00:00",
+  "supportedRids": [
+    "linux-x64",
+    "osx-arm64",
+    "win-x64"
+  ],
+  "tags": [
+    "productivity",
+    "automation",
+    "workspace",
+    "programs",
+    "launcher",
+    "context-switching"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": true
+  }
+}

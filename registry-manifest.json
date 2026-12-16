@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 231,
-  "generatedAt": "2026-12-15T18:43:56.4925482+00:00",
+  "sequence": 232,
+  "generatedAt": "2026-12-16T15:18:01.8748825+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -561,8 +561,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "5bfa24fcde2740c21946ed833c0af5990366e5ee12f65040e28508a40d7676d1",
-      "size": 2595
+      "sha256": "2a8a36cd0c7e421ef005fccfcb04249d021028beb0a4c6e637db80e43034d548",
+      "size": 2638
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -3783,6 +3783,31 @@
       "path": "plugins/com.willianquintino.super-productivity/versions/1.0.1/manifest.json",
       "sha256": "fc0a24acb0650d30f41a95bd97a95d6ce1f9825c26beddc828f9327f9e530be0",
       "size": 2296
+    },
+    {
+      "path": "plugins/com.willianquintino.workspace-modes/manifest.json",
+      "sha256": "3f2fe309578b12a0ec21aaf6463a715a80dc73029e998f062c0339d59db20492",
+      "size": 1138
+    },
+    {
+      "path": "plugins/com.willianquintino.workspace-modes/versions/1.0.1/changelog.md",
+      "sha256": "b47cc76507ea94dfa74436dede1ab0afb09f23fb92d4e50b655c48f54b9db739",
+      "size": 508
+    },
+    {
+      "path": "plugins/com.willianquintino.workspace-modes/versions/1.0.1/dependencies.json",
+      "sha256": "ef410b85fd91e5f27e2bd37869706f8d42b5e9f6d8f0acc13d55488ecc8bb5ab",
+      "size": 1742
+    },
+    {
+      "path": "plugins/com.willianquintino.workspace-modes/versions/1.0.1/description.md",
+      "sha256": "bd602de3e2e44c7aa61be5bd57533a31be0576f94de1075a181893a5689e517f",
+      "size": 9462
+    },
+    {
+      "path": "plugins/com.willianquintino.workspace-modes/versions/1.0.1/manifest.json",
+      "sha256": "e3d42573f551f2d0d22123a6e5289248a66a45cdddac412760b77f2cd86d6d1e",
+      "size": 2275
     },
     {
       "path": "plugins/com.yussefabdelwahab.comfyui-job-monitor/manifest.json",
