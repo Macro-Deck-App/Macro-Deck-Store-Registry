@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 233,
-  "generatedAt": "2026-12-16T21:29:22.6757825+00:00",
+  "sequence": 234,
+  "generatedAt": "2026-12-17T16:17:08.3208499+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -3906,8 +3906,8 @@
     },
     {
       "path": "plugins/de.christianalpen.reaperdeck/manifest.json",
-      "sha256": "a59836ff646a8a5f7328149aec8ef503bdace89a4a156628af98ac0a20a574b4",
-      "size": 913
+      "sha256": "635107f4932e2a9f9da2404b8f7c28ade9f48ee105311188da02e7c5904290b4",
+      "size": 938
     },
     {
       "path": "plugins/de.christianalpen.reaperdeck/versions/1.0.0/changelog.md",
