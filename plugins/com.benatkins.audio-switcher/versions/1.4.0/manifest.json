@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.benatkins.audio-switcher/1.4.0/com.benatkins.audio-switcher-v1.4.0.macroDeckPlugin",
+  "sha256": "bcedf57614f4aa2a59e17e126ecf46ad6c14a8497337a69a3f7ed14ace0c061c",
+  "size": 3346680,
+  "uploadedAt": "2026-12-19T13:14:25.195993+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.benatkins.audio-switcher/assets/beb4bfc6b77629dc-beb4bfc6b77629dc2be30d66fe97a77fd99143fa5489563a42e4dd367f1368b0.svg",
+      "sha256": "beb4bfc6b77629dc2be30d66fe97a77fd99143fa5489563a42e4dd367f1368b0",
+      "size": 294,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.benatkins.audio-switcher/assets/467f34b619437579-467f34b619437579bd4094f9a0274bbf333f2b35323573e7a203af9494c44700.png",
+        "sha256": "467f34b619437579bd4094f9a0274bbf333f2b35323573e7a203af9494c44700",
+        "size": 25700,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.benatkins.audio-switcher/assets/06840309f0dfbddb-06840309f0dfbddb46fbf692c726868afe452036ed75fe83723abc48b225d310.png",
+        "sha256": "06840309f0dfbddb46fbf692c726868afe452036ed75fe83723abc48b225d310",
+        "size": 28375,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.benatkins.audio-switcher/assets/21fab2b7175fe734-21fab2b7175fe7343254ca4eb4bf95a78d67ba62870e919b0c575e20894f7016.png",
+        "sha256": "21fab2b7175fe7343254ca4eb4bf95a78d67ba62870e919b0c575e20894f7016",
+        "size": 68374,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.benatkins.audio-switcher/assets/6130b81b008df497-6130b81b008df497101abb2712b558bb5dadb6f17769e743f3d0a508b29946b6.png",
+        "sha256": "6130b81b008df497101abb2712b558bb5dadb6f17769e743f3d0a508b29946b6",
+        "size": 69369,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.benatkins.audio-switcher/assets/08f86975059ee5aa-08f86975059ee5aaa64f49ea074f6a903276705e3e673827e38bc1c1b413836c.png",
+        "sha256": "08f86975059ee5aaa64f49ea074f6a903276705e3e673827e38bc1c1b413836c",
+        "size": 49705,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.4.0",
+    "commit": "537dfd2f3ff02fed11c3838152b6a0e11d7ffc98"
+  }
+}

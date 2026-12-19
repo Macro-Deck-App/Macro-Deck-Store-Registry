@@ -1,0 +1,2 @@
+- Level meters on outputs and inputs (widget setting)
+- README: Open in the Macro Deck Store badge

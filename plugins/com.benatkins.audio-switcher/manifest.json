@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "Audio Device Switcher",
+  "id": "com.benatkins.audio-switcher",
+  "latestVersion": "1.4.0",
+  "description": "A widget and action for switching and showing active input and output devices",
+  "publisher": "ben atkins",
+  "repository": "https://github.com/benjimonjo/macrodeck-audio-switcher",
+  "license": "MIT",
+  "createdAt": "2026-12-19T13:40:42.8549194+00:00",
+  "updatedAt": "2026-12-19T13:40:42.8549194+00:00",
+  "supportedRids": [
+    "linux-x64",
+    "osx-arm64",
+    "win-x64"
+  ],
+  "tags": [
+    "music"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": true
+  }
+}
