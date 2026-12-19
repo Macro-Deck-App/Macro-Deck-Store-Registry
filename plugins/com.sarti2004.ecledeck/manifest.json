@@ -3,13 +3,13 @@
   "kind": "plugin",
   "name": "EcleDeck",
   "id": "com.sarti2004.ecledeck",
-  "latestVersion": "0.1.0",
+  "latestVersion": "0.2.1",
   "description": "Control the Eclectic DAW from Macro Deck: run commands, select tracks and switch articulations from the deck.",
   "publisher": "Sarti2004",
   "repository": "https://github.com/Sarti2004/EcleDeck",
   "license": "MIT",
   "createdAt": "2026-12-15T18:43:56.4881941+00:00",
-  "updatedAt": "2026-12-15T18:43:56.4881941+00:00",
+  "updatedAt": "2026-12-19T02:16:50.3733856+00:00",
   "supportedRids": [
     "osx-arm64",
     "win-x64"

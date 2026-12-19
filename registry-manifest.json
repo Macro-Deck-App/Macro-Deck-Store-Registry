@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 234,
-  "generatedAt": "2026-12-17T16:17:08.3208499+00:00",
+  "sequence": 235,
+  "generatedAt": "2026-12-19T02:16:50.3797542+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -3061,7 +3061,7 @@
     },
     {
       "path": "plugins/com.sarti2004.ecledeck/manifest.json",
-      "sha256": "34b0440df4852451fd0f671d4c4360523149b318cdd77f235d29bf7c135afae2",
+      "sha256": "6bac2b3ea0a9c3d59a274eaa2f3bb89f77b9ed62e970d731845877cdb4f5a943",
       "size": 716
     },
     {
@@ -3082,6 +3082,26 @@
     {
       "path": "plugins/com.sarti2004.ecledeck/versions/0.1.0/manifest.json",
       "sha256": "c3e355da6973c319a531c5c64cccecbc2bfb3be49f88617d9c614bcb8bc18c78",
+      "size": 2177
+    },
+    {
+      "path": "plugins/com.sarti2004.ecledeck/versions/0.2.1/changelog.md",
+      "sha256": "f89922b2bb260980c76d6fd1d62d0c97dbaf75713b0855e252fc7ef996814685",
+      "size": 223
+    },
+    {
+      "path": "plugins/com.sarti2004.ecledeck/versions/0.2.1/dependencies.json",
+      "sha256": "abad697f75b80465a87992fe4baaf80dba8990a54cb513a5ac024e44cab99f4f",
+      "size": 1704
+    },
+    {
+      "path": "plugins/com.sarti2004.ecledeck/versions/0.2.1/description.md",
+      "sha256": "b912fb0acce95b10443d2d6aa2932b2435ec857977a5b751198fe819c219b5f3",
+      "size": 2502
+    },
+    {
+      "path": "plugins/com.sarti2004.ecledeck/versions/0.2.1/manifest.json",
+      "sha256": "eec90c72c8f74e5aca9b84522c55f462df767fc163be5bffaa035abb1b7cf0ee",
       "size": 2177
     },
     {
