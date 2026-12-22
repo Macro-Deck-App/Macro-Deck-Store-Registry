@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "YTM Synced Lyrics",
+  "id": "io.github.shimontu.ytm-synced-lyrics",
+  "latestVersion": "1.0.2",
+  "description": "Displays real-time synced lyrics from YouTube Music Desktop App using LRCLIB.",
+  "publisher": "ShimonTu",
+  "repository": "https://github.com/ShimonTu/YtmSyncedLyrics",
+  "license": "MIT",
+  "createdAt": "2026-12-22T07:33:57.9075316+00:00",
+  "updatedAt": "2026-12-22T07:33:57.9075316+00:00",
+  "supportedRids": [
+    "linux-x64",
+    "osx-arm64",
+    "win-x64"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": false,
+    "services": [
+      "Gemini"
+    ]
+  }
+}

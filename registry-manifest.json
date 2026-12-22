@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 237,
-  "generatedAt": "2026-12-19T20:35:42.6996453+00:00",
+  "sequence": 238,
+  "generatedAt": "2026-12-22T07:33:57.912095+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -97,6 +97,16 @@
     {
       "path": "certificates/cert_24148784d72c935869525b3822b3727d.sig",
       "sha256": "aed3b0aa1b464b5508bdfd3cea20965cb5b0f54acfc443bfd23cb641b3766ab3",
+      "size": 89
+    },
+    {
+      "path": "certificates/cert_2a8eded53b82ca1a8f9d94b8cf641d21.json",
+      "sha256": "44b796e83ca802cb35b2d7d85a4ef2350adf6f1a88bb7a3ed0429a665f6057c8",
+      "size": 627
+    },
+    {
+      "path": "certificates/cert_2a8eded53b82ca1a8f9d94b8cf641d21.sig",
+      "sha256": "b7492acb7227d6686c64c954eab8433fad4d08611115d6bccc0c570908539d3b",
       "size": 89
     },
     {
@@ -571,8 +581,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "20ead9e306bbfc804a07569dedfaadcd81fea6f3f6264dfa712418d3507e0800",
-      "size": 2674
+      "sha256": "b6a8fe7ad3233bf239b2ac3901bb1b1e34279d2de7e3dce557929ad1eb07d7d3",
+      "size": 2718
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -4138,6 +4148,31 @@
       "path": "plugins/io.github.murciasindicatolibre.desktop-overlay/versions/0.1.0-beta.4/manifest.json",
       "sha256": "fc43c7af02ed2846f9fd966e2a652102538b0178000e9624a4340bddbf01db2f",
       "size": 1280
+    },
+    {
+      "path": "plugins/io.github.shimontu.ytm-synced-lyrics/manifest.json",
+      "sha256": "ede22562c247492c6103ba71ca3ed6db694438adb90e0630c882745d140620f6",
+      "size": 706
+    },
+    {
+      "path": "plugins/io.github.shimontu.ytm-synced-lyrics/versions/1.0.2/changelog.md",
+      "sha256": "e50f6ee09d5477ceb609b0d9134872aebfe3257ba0d0aecca689a4f29f23bbce",
+      "size": 2882
+    },
+    {
+      "path": "plugins/io.github.shimontu.ytm-synced-lyrics/versions/1.0.2/dependencies.json",
+      "sha256": "e2eae11a93371b5580425ea8457dfa3a96d5a31463a181c82e63d79c554aba5e",
+      "size": 1714
+    },
+    {
+      "path": "plugins/io.github.shimontu.ytm-synced-lyrics/versions/1.0.2/description.md",
+      "sha256": "de8fce296e8fb94eba1e394ece600076d636f04bd23495bd14f375aed4ee7efa",
+      "size": 3712
+    },
+    {
+      "path": "plugins/io.github.shimontu.ytm-synced-lyrics/versions/1.0.2/manifest.json",
+      "sha256": "6091b284108b3c78a552753d14afbc9b1c9541cac3f7f1989462cf911da5c6e8",
+      "size": 1926
     },
     {
       "path": "plugins/net.ziopuzzle.custombutton/manifest.json",
