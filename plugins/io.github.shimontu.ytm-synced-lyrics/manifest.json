@@ -9,11 +9,15 @@
   "repository": "https://github.com/ShimonTu/YtmSyncedLyrics",
   "license": "MIT",
   "createdAt": "2026-12-22T07:33:57.9075316+00:00",
-  "updatedAt": "2026-12-22T07:33:57.9075316+00:00",
+  "updatedAt": "2026-12-22T08:06:08.3152597+00:00",
   "supportedRids": [
     "linux-x64",
     "osx-arm64",
     "win-x64"
+  ],
+  "tags": [
+    "music",
+    "lyrics-provider"
   ],
   "ai": {
     "interaction": false,
