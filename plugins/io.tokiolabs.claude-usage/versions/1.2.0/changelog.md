@@ -1,0 +1,3 @@
+- Reads the usage Claude Code caches in ~/.claude.json instead of the Keychain; no login, no token, no network requests.
+- Refreshes stale numbers with `claude -p /usage` (hooks off, no session saved).
+- Renamed to Claude Usage for Mac; README covers Store install and requirements.

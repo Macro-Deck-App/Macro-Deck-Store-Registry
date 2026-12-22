@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 240,
-  "generatedAt": "2026-12-22T20:30:12.36333+00:00",
+  "sequence": 241,
+  "generatedAt": "2026-12-22T20:31:15.3917407+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -277,6 +277,16 @@
     {
       "path": "certificates/cert_945677286977d64ae7cb58bb01a08697.sig",
       "sha256": "0cdb893c9316e66b94957db286a570c7bf4d2187b3a7386d903c0c6e46ad15db",
+      "size": 89
+    },
+    {
+      "path": "certificates/cert_94d9fee3d8e4530a51e6bed619052db3.json",
+      "sha256": "2bdfe73117b650d606dbfb792164067d56789bc1e892c0d4b6f17034ee198872",
+      "size": 624
+    },
+    {
+      "path": "certificates/cert_94d9fee3d8e4530a51e6bed619052db3.sig",
+      "sha256": "a619033494ca42f8b3ab8ca42ec929d304420f58c341473227cdc8ae19f47e4f",
       "size": 89
     },
     {
@@ -581,8 +591,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "b6a8fe7ad3233bf239b2ac3901bb1b1e34279d2de7e3dce557929ad1eb07d7d3",
-      "size": 2718
+      "sha256": "7cbb08fefaef8b866854996a9bb51595434f919f2aee6cbc7f7b99d2046de286",
+      "size": 2751
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -4193,6 +4203,31 @@
       "path": "plugins/io.github.shimontu.ytm-synced-lyrics/versions/1.0.2/manifest.json",
       "sha256": "6091b284108b3c78a552753d14afbc9b1c9541cac3f7f1989462cf911da5c6e8",
       "size": 1926
+    },
+    {
+      "path": "plugins/io.tokiolabs.claude-usage/manifest.json",
+      "sha256": "8ef512050671399d6433b34ddd65fa69c69d71c8bba7f808020c0315881245ce",
+      "size": 816
+    },
+    {
+      "path": "plugins/io.tokiolabs.claude-usage/versions/1.2.0/changelog.md",
+      "sha256": "e6f1dae8a84972c61af61994299c3e447e917bdf0c6204df7218afff2cf844a6",
+      "size": 283
+    },
+    {
+      "path": "plugins/io.tokiolabs.claude-usage/versions/1.2.0/dependencies.json",
+      "sha256": "82977fe1aba2d3aa976e4d2ed1e7794ddab48e7b5a544954569945982b708350",
+      "size": 1666
+    },
+    {
+      "path": "plugins/io.tokiolabs.claude-usage/versions/1.2.0/description.md",
+      "sha256": "e55a99f9c14e4ea96ebfce024f08e292bc6cc573bedbc1c5c0544ae83902bc07",
+      "size": 5596
+    },
+    {
+      "path": "plugins/io.tokiolabs.claude-usage/versions/1.2.0/manifest.json",
+      "sha256": "fa3a66c16cca44421f989bcf94a8adae15d7d48e516118685c854e821e857b6b",
+      "size": 1177
     },
     {
       "path": "plugins/net.ziopuzzle.custombutton/manifest.json",

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "Claude Usage for Mac",
+  "id": "io.tokiolabs.claude-usage",
+  "latestVersion": "1.2.0",
+  "description": "Your Claude 5-hour and weekly usage on Macro Deck: rings with % used, colour by level and time until reset.",
+  "publisher": "robbiee",
+  "repository": "https://github.com/robbiee/macrodeck-claude-usage",
+  "license": "MIT",
+  "createdAt": "2026-12-22T20:31:15.3795858+00:00",
+  "updatedAt": "2026-12-22T20:31:15.3795858+00:00",
+  "supportedRids": [
+    "osx-arm64"
+  ],
+  "tags": [
+    "ai",
+    "monitoring",
+    "claude",
+    "claude-code",
+    "usage",
+    "limits",
+    "rate-limit",
+    "anthropic",
+    "developer"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": true
+  }
+}
