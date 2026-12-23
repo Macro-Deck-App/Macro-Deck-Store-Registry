@@ -1,0 +1,5 @@
+- Added Linux (x64) support. On Linux, sign Claude Code in once (see README).
+- The context meter now follows the conversation you are in.
+- The context window matches your auto-compact setting; auto is 400k on 1M models.
+- After a compaction, the smaller context shows at once.
+- Fixed: Open Claude did nothing when the desktop app was installed from the Microsoft Store.

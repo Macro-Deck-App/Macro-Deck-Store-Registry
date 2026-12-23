@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 243,
-  "generatedAt": "2026-12-23T16:21:18.4972132+00:00",
+  "sequence": 244,
+  "generatedAt": "2026-12-23T16:21:42.7206239+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -2906,8 +2906,8 @@
     },
     {
       "path": "plugins/com.sagiv1011.claude-usage-meter/manifest.json",
-      "sha256": "120d52daf871672175d7a0efdd5bd202bced23bb604d0f0d607def58dd21ed81",
-      "size": 791
+      "sha256": "c0fa81c1448d94309e5c1803c1b60c0eab4f27a6d35d188803dd363f1900f137",
+      "size": 807
     },
     {
       "path": "plugins/com.sagiv1011.claude-usage-meter/versions/1.0.0/changelog.md",
@@ -2927,6 +2927,26 @@
     {
       "path": "plugins/com.sagiv1011.claude-usage-meter/versions/1.0.0/manifest.json",
       "sha256": "c0b91f4718a1707db613bb6f1febd667911dacb55cabdc8727ac0c0dd6ff23a1",
+      "size": 3654
+    },
+    {
+      "path": "plugins/com.sagiv1011.claude-usage-meter/versions/1.1.1/changelog.md",
+      "sha256": "c0f4b3f1c2e2d2fdaa3892b584be90439a5c85f2a92108df6044e3d8f3492087",
+      "size": 373
+    },
+    {
+      "path": "plugins/com.sagiv1011.claude-usage-meter/versions/1.1.1/dependencies.json",
+      "sha256": "9764dae64ed15b1b0c423489075c2b977672f0aa1d042420b0b8decc2f57206d",
+      "size": 1676
+    },
+    {
+      "path": "plugins/com.sagiv1011.claude-usage-meter/versions/1.1.1/description.md",
+      "sha256": "820638bee01fe0e7142e6a40d31ec6075de4cafb240d335c515f9e6fdb5eecfc",
+      "size": 7383
+    },
+    {
+      "path": "plugins/com.sagiv1011.claude-usage-meter/versions/1.1.1/manifest.json",
+      "sha256": "65a7a084c54908d98a8e03fee5611171ac42352a8aa52671c3503d16c5fc4ac6",
       "size": 3654
     },
     {

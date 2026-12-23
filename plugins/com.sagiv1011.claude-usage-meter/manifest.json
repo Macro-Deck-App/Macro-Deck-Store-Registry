@@ -3,14 +3,15 @@
   "kind": "plugin",
   "name": "Usage Meter for Claude",
   "id": "com.sagiv1011.claude-usage-meter",
-  "latestVersion": "1.0.0",
+  "latestVersion": "1.1.1",
   "description": "Shows your Claude 5-hour and weekly usage limits and the context of your latest conversation on a customizable deck tile.",
   "publisher": "sagiv1011",
   "repository": "https://github.com/sagiv1011/claude-usage-meter-macrodeck",
   "license": "MIT",
   "createdAt": "2026-11-28T19:29:26.2389514+00:00",
-  "updatedAt": "2026-11-28T19:29:26.2389514+00:00",
+  "updatedAt": "2026-12-23T16:21:42.717583+00:00",
   "supportedRids": [
+    "linux-x64",
     "win-x64"
   ],
   "tags": [
