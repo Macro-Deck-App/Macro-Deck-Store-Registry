@@ -1,0 +1,2 @@
+- When Claude Code is signed out, the tiles say "sign in: run claude in Terminal" (and "install Claude Code" when it is missing).
+- Store and README screenshots are real captures from a deck.

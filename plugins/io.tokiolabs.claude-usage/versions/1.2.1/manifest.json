@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/io.tokiolabs.claude-usage/1.2.1/io.tokiolabs.claude-usage-v1.2.1.macroDeckPlugin",
+  "sha256": "c0b6f3fb15e092a1183e0902d3a72499ee83056b935a23c1cb398cb2fb2d8907",
+  "size": 1148180,
+  "uploadedAt": "2026-12-23T05:46:15.387814+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/io.tokiolabs.claude-usage/assets/a3ef47a28d23bf51-a3ef47a28d23bf51f6f9848fce86adac5ccba2bdc57e0652c04ac117fc39a683.svg",
+      "sha256": "a3ef47a28d23bf51f6f9848fce86adac5ccba2bdc57e0652c04ac117fc39a683",
+      "size": 1026,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/io.tokiolabs.claude-usage/assets/816eccb4bc7e2331-816eccb4bc7e23319fcf07d0b6b87cbab72baea3e5548a7aef7178c411813e87.png",
+        "sha256": "816eccb4bc7e23319fcf07d0b6b87cbab72baea3e5548a7aef7178c411813e87",
+        "size": 117745,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/io.tokiolabs.claude-usage/assets/53761b798d599f50-53761b798d599f50b2ff5ea9dbe38a316604ec1b171d80dc0a4eef229358a1b3.png",
+        "sha256": "53761b798d599f50b2ff5ea9dbe38a316604ec1b171d80dc0a4eef229358a1b3",
+        "size": 188503,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.2.1",
+    "commit": "907c46b9e3b03ef0c895bdae3ad5f7f4a2d4a58f"
+  }
+}

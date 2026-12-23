@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 241,
-  "generatedAt": "2026-12-22T20:31:15.3917407+00:00",
+  "sequence": 242,
+  "generatedAt": "2026-12-23T07:32:38.7870429+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -4206,7 +4206,7 @@
     },
     {
       "path": "plugins/io.tokiolabs.claude-usage/manifest.json",
-      "sha256": "8ef512050671399d6433b34ddd65fa69c69d71c8bba7f808020c0315881245ce",
+      "sha256": "aa0f3f48a7001193bcb8002d5312bb702e7001817710a9ad30cad81302d4e57b",
       "size": 816
     },
     {
@@ -4228,6 +4228,26 @@
       "path": "plugins/io.tokiolabs.claude-usage/versions/1.2.0/manifest.json",
       "sha256": "fa3a66c16cca44421f989bcf94a8adae15d7d48e516118685c854e821e857b6b",
       "size": 1177
+    },
+    {
+      "path": "plugins/io.tokiolabs.claude-usage/versions/1.2.1/changelog.md",
+      "sha256": "a2cf6c81dc6ef7ec4fef496a03c32241de19002116241a3711d03dee06bc2920",
+      "size": 192
+    },
+    {
+      "path": "plugins/io.tokiolabs.claude-usage/versions/1.2.1/dependencies.json",
+      "sha256": "82977fe1aba2d3aa976e4d2ed1e7794ddab48e7b5a544954569945982b708350",
+      "size": 1666
+    },
+    {
+      "path": "plugins/io.tokiolabs.claude-usage/versions/1.2.1/description.md",
+      "sha256": "3dadf5fb1fdd1c732512447d9f187837b8290b24c97ebda5c6bd0a16b8c8edd5",
+      "size": 6116
+    },
+    {
+      "path": "plugins/io.tokiolabs.claude-usage/versions/1.2.1/manifest.json",
+      "sha256": "31e697b9810b1217cdd7a8e40bd41a8cb5ecaf4924e8ce15bec0ee1531d534b9",
+      "size": 1520
     },
     {
       "path": "plugins/net.ziopuzzle.custombutton/manifest.json",
