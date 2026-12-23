@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.metronome/1.2.0/com.sarti2004.metronome-v1.2.0.macroDeckPlugin",
+  "sha256": "c1c001dc4c07112b95d83c7e3315688da980d0c84811332f9714ac0d8f40ddfa",
+  "size": 7975853,
+  "uploadedAt": "2026-12-23T22:42:33.708857+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.metronome/assets/b1aaa76dfef00c01-b1aaa76dfef00c01f29ba967415f4ab73387c82bec570567940a2523f0324a78.svg",
+      "sha256": "b1aaa76dfef00c01f29ba967415f4ab73387c82bec570567940a2523f0324a78",
+      "size": 7749,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.metronome/assets/14afbb8b71cc96a0-14afbb8b71cc96a01d670aeb38a5a2dda001b04e7c694af8a7412c7ecf41365d.jpg",
+        "sha256": "14afbb8b71cc96a01d670aeb38a5a2dda001b04e7c694af8a7412c7ecf41365d",
+        "size": 132375,
+        "contentType": "image/jpeg"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.metronome/assets/5dfedc64e70a8182-5dfedc64e70a8182eab420d43c1c27603f13d06e13765b0886433050c510c131.png",
+        "sha256": "5dfedc64e70a8182eab420d43c1c27603f13d06e13765b0886433050c510c131",
+        "size": 53554,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.2.0",
+    "commit": "5774ee7ce3236998efb2befd836f8986e5d120c1"
+  }
+}

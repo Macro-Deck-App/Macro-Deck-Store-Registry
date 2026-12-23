@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 244,
-  "generatedAt": "2026-12-23T16:21:42.7206239+00:00",
+  "sequence": 245,
+  "generatedAt": "2026-12-23T23:07:39.3928479+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -3201,8 +3201,8 @@
     },
     {
       "path": "plugins/com.sarti2004.metronome/manifest.json",
-      "sha256": "8abcb3acac03af8008f153abd9749fbe07451ae55dcf4a8197b0f1ad402d3567",
-      "size": 621
+      "sha256": "b65533662d52b55f4602f5f41e8341f8b8c3435f319ceac716bf63a268c8b449",
+      "size": 658
     },
     {
       "path": "plugins/com.sarti2004.metronome/versions/1.0.0/changelog.md",
@@ -3243,6 +3243,26 @@
       "path": "plugins/com.sarti2004.metronome/versions/1.1.0/manifest.json",
       "sha256": "7abe80bae4f9e51d6f781a56af48bcaec290541d8975ef1bb1617fee0f35e0e2",
       "size": 1170
+    },
+    {
+      "path": "plugins/com.sarti2004.metronome/versions/1.2.0/changelog.md",
+      "sha256": "bcf02a7d1bbb09b34ff8855555c94eabf6ea1f7f887c3c52f9e10f91dd2982f8",
+      "size": 202
+    },
+    {
+      "path": "plugins/com.sarti2004.metronome/versions/1.2.0/dependencies.json",
+      "sha256": "abe47e3638ad22b528e031434e889220e6aeedc91e51856ef9ced96e3e3553b2",
+      "size": 2398
+    },
+    {
+      "path": "plugins/com.sarti2004.metronome/versions/1.2.0/description.md",
+      "sha256": "14fef397f6281bd9dd379deb02d352ca90543caad0451759fee6dcb54fabffb0",
+      "size": 1306
+    },
+    {
+      "path": "plugins/com.sarti2004.metronome/versions/1.2.0/manifest.json",
+      "sha256": "a0ab8424721bd6598c85324845742561b63ad04ef25829549c6e9ef0bb935b23",
+      "size": 1510
     },
     {
       "path": "plugins/com.sarti2004.midi-router/manifest.json",
