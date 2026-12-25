@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/index.schema.json",
   "version": 1,
-  "generatedAt": "2026-12-22T20:31:15.3795858+00:00",
+  "generatedAt": "2026-12-25T15:21:26.9330336+00:00",
   "plugins": [
     "app.counttogether.counttogether-macro-deck-plugin",
     "com.alexand7e.claude-usage",
@@ -67,6 +67,7 @@
     "pro.daneo.teamspeak3plugin"
   ],
   "iconPacks": [
+    "app.neutral-tools.focus-deck",
     "com.dodecadev.powered-steel",
     "com.fire.black-gold-luxury",
     "com.simplyjames.mdi-icons",

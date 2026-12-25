@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 245,
-  "generatedAt": "2026-12-23T23:07:39.3928479+00:00",
+  "sequence": 246,
+  "generatedAt": "2026-12-25T15:21:26.9589395+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -137,6 +137,16 @@
     {
       "path": "certificates/cert_3a872b8bfeccbda310d74c449abef0e0.sig",
       "sha256": "b987ddfb07ae41c1b14e609d068bc8e2fb20524c8d5f41ca7b74a4a7e1d40ab6",
+      "size": 89
+    },
+    {
+      "path": "certificates/cert_4e043ea62a2e53aafee9d35425acf293.json",
+      "sha256": "981626a4754cd3ce07f0379032f04b24a5a8f1e1fb54e3d7a6d92014196af314",
+      "size": 635
+    },
+    {
+      "path": "certificates/cert_4e043ea62a2e53aafee9d35425acf293.sig",
+      "sha256": "f8c60f0dcb702435b57ee06545f4d9ee6b6ffbeec103d00df60249d2d623227b",
       "size": 89
     },
     {
@@ -470,6 +480,26 @@
       "size": 89
     },
     {
+      "path": "icon-packs/app.neutral-tools.focus-deck/manifest.json",
+      "sha256": "cdc710d9bd8f55bc255db5d7ee49def1b2cbd70e3f5d43d674b456b3b485281d",
+      "size": 648
+    },
+    {
+      "path": "icon-packs/app.neutral-tools.focus-deck/versions/1.0.0/changelog.md",
+      "sha256": "480595daa85434a1e21ddab85bcc773393bcae3e4ab8816280638da31d7ed876",
+      "size": 377
+    },
+    {
+      "path": "icon-packs/app.neutral-tools.focus-deck/versions/1.0.0/description.md",
+      "sha256": "dc44c805c6fb7b223d72107c966ceb0075f51a5070359db6006018f3b2d6ad94",
+      "size": 953
+    },
+    {
+      "path": "icon-packs/app.neutral-tools.focus-deck/versions/1.0.0/manifest.json",
+      "sha256": "6b55c240244200278a8b75be1d2351d940947bcfda45957ceda79e2c2dc3d322",
+      "size": 1095
+    },
+    {
       "path": "icon-packs/com.dodecadev.powered-steel/manifest.json",
       "sha256": "e81c2287f9c1fcd98c829ec2f98a2e394c333c41ea917992216230aa4a449f98",
       "size": 642
@@ -591,8 +621,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "7cbb08fefaef8b866854996a9bb51595434f919f2aee6cbc7f7b99d2046de286",
-      "size": 2751
+      "sha256": "743d8b1a23ffd1e7ca595fc47022d8393b5037d5bc9581c24b8df610cd69e2d1",
+      "size": 2787
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",

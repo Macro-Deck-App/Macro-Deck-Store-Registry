@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/icon-packs/app.neutral-tools.focus-deck/1.0.0/app.neutral-tools.focus-deck-v1.0.0.macroDeckIconPack",
+  "sha256": "ad497d4a2a1737b73c11974650b39e161e33d099d6a39d63e576858accd4990c",
+  "size": 2751573,
+  "uploadedAt": "2026-12-25T01:40:55.731165+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/icon-packs/app.neutral-tools.focus-deck/assets/3ba63012ae0eddf1-3ba63012ae0eddf1e5f7ba1b9abd542636759533f3f5d3c87dbf5327fa27b5fa.png",
+      "sha256": "3ba63012ae0eddf1e5f7ba1b9abd542636759533f3f5d3c87dbf5327fa27b5fa",
+      "size": 44124,
+      "contentType": "image/png"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/icon-packs/app.neutral-tools.focus-deck/assets/0d08550545e11f03-0d08550545e11f03f49b5c7ff0d7707d246e98d28ba87881d17144b5293a7d74.png",
+        "sha256": "0d08550545e11f03f49b5c7ff0d7707d246e98d28ba87881d17144b5293a7d74",
+        "size": 157237,
+        "contentType": "image/png"
+      }
+    ]
+  }
+}
