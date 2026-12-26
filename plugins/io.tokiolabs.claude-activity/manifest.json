@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "Claude Activity for Mac",
+  "id": "io.tokiolabs.claude-activity",
+  "latestVersion": "1.0.1",
+  "description": "See what Claude Code is doing on your deck: working, running a tool, idle, or waiting for your permission.",
+  "publisher": "robbiee",
+  "repository": "https://github.com/robbiee/macrodeck-claude-activity",
+  "license": "MIT",
+  "createdAt": "2026-12-26T23:43:43.7440723+00:00",
+  "updatedAt": "2026-12-26T23:43:43.7440723+00:00",
+  "supportedRids": [
+    "osx-arm64"
+  ],
+  "tags": [
+    "claude-code",
+    "claude",
+    "developer-tools",
+    "hooks",
+    "status",
+    "notifications",
+    "development",
+    "productivity"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": false
+  }
+}

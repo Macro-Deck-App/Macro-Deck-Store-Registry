@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 247,
-  "generatedAt": "2026-12-26T11:46:08.7771996+00:00",
+  "sequence": 248,
+  "generatedAt": "2026-12-26T23:43:43.7520728+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -621,8 +621,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "743d8b1a23ffd1e7ca595fc47022d8393b5037d5bc9581c24b8df610cd69e2d1",
-      "size": 2787
+      "sha256": "73f04339117b79d96c9c637116b6f6be0f4f52460ea742582a72d645d8db2103",
+      "size": 2823
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -4313,6 +4313,31 @@
       "path": "plugins/io.github.shimontu.ytm-synced-lyrics/versions/1.0.4/manifest.json",
       "sha256": "2409b25d026554bc805ebea83f0b2173bcbf9f975c5cc94971f1562f491ba938",
       "size": 1926
+    },
+    {
+      "path": "plugins/io.tokiolabs.claude-activity/manifest.json",
+      "sha256": "ba03f0d61c30c877ead3cf0f6419f84b5a61cc4b87568962eaca03a153b77168",
+      "size": 828
+    },
+    {
+      "path": "plugins/io.tokiolabs.claude-activity/versions/1.0.1/changelog.md",
+      "sha256": "c101d37f7636347f54f1ecc6345ce17db2e63abc88321005fbbe6ebcb0e8ab63",
+      "size": 444
+    },
+    {
+      "path": "plugins/io.tokiolabs.claude-activity/versions/1.0.1/dependencies.json",
+      "sha256": "9764dae64ed15b1b0c423489075c2b977672f0aa1d042420b0b8decc2f57206d",
+      "size": 1676
+    },
+    {
+      "path": "plugins/io.tokiolabs.claude-activity/versions/1.0.1/description.md",
+      "sha256": "dbf3423435c70d999bee44d6ed1512e11cfdcde0a0f2272857102e3abd871043",
+      "size": 7706
+    },
+    {
+      "path": "plugins/io.tokiolabs.claude-activity/versions/1.0.1/manifest.json",
+      "sha256": "422398762c489e230f792159b86cdfeb8306b4699d9a50027a2645e4cc2b0b21",
+      "size": 1878
     },
     {
       "path": "plugins/io.tokiolabs.claude-usage/manifest.json",
