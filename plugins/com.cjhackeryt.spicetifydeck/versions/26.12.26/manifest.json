@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.cjhackeryt.spicetifydeck/26.12.26/com.cjhackeryt.spicetifydeck-v26.12.26.macroDeckPlugin",
+  "sha256": "454383875e76d956c0607d3e1b7df947eda4f6bc8feb1b72e1bfedf6b9cf65e6",
+  "size": 6271938,
+  "uploadedAt": "2026-12-26T20:38:04.019043+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.cjhackeryt.spicetifydeck/assets/17f3819fb0b3c27d-17f3819fb0b3c27da286f9b13dc0d1626078084894e20dec5d2b353e7c1ed8d4.svg",
+      "sha256": "17f3819fb0b3c27da286f9b13dc0d1626078084894e20dec5d2b353e7c1ed8d4",
+      "size": 945,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.cjhackeryt.spicetifydeck/assets/f1541d94b8661c71-f1541d94b8661c7110bd448ce51db542a1270355496ebd5903400b78b378ddc6.png",
+        "sha256": "f1541d94b8661c7110bd448ce51db542a1270355496ebd5903400b78b378ddc6",
+        "size": 456485,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v26.12.26",
+    "commit": "7016cf54682c38eabed30abb06ade82e262fa353"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 248,
-  "generatedAt": "2026-12-26T23:43:43.7520728+00:00",
+  "sequence": 249,
+  "generatedAt": "2026-12-26T23:52:20.5335051+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -981,8 +981,8 @@
     },
     {
       "path": "plugins/com.cjhackeryt.spicetifydeck/manifest.json",
-      "sha256": "11c2686833827aefffd555309ab2fad5c65f747a6d53119e6b4cff1b7fe4b07e",
-      "size": 856
+      "sha256": "a39d67ee73a3f62ce50261eb1da297cda5185b84493896e8444a05525154b8ae",
+      "size": 861
     },
     {
       "path": "plugins/com.cjhackeryt.spicetifydeck/versions/1.0.3/changelog.md",
@@ -1043,6 +1043,26 @@
       "path": "plugins/com.cjhackeryt.spicetifydeck/versions/2.0.5/manifest.json",
       "sha256": "29bf2455529177e8d8614bdceb2315f80ee7d31e3112ff46805b486d9070bb5d",
       "size": 1188
+    },
+    {
+      "path": "plugins/com.cjhackeryt.spicetifydeck/versions/26.12.26/changelog.md",
+      "sha256": "0460bce2e0026405edb8923e9921b7df86c2e90ddeef1b812b21d928b2fb4759",
+      "size": 232
+    },
+    {
+      "path": "plugins/com.cjhackeryt.spicetifydeck/versions/26.12.26/dependencies.json",
+      "sha256": "c0ad4a55d0ba897664f4dba9da907b1e668ef599d84d9766374d2f9cc666c82d",
+      "size": 1742
+    },
+    {
+      "path": "plugins/com.cjhackeryt.spicetifydeck/versions/26.12.26/description.md",
+      "sha256": "e1c34f8eb8a8037a4095f282268342c29e7c2f8b9aafb60ff2976e7b211e5359",
+      "size": 2609
+    },
+    {
+      "path": "plugins/com.cjhackeryt.spicetifydeck/versions/26.12.26/manifest.json",
+      "sha256": "e6c6a5a9d8f0265cca2ab02f9d644401f28f3fd29b528f8d3d4de578813bca33",
+      "size": 1197
     },
     {
       "path": "plugins/com.cjhackeryt.steelseriessonar/manifest.json",
