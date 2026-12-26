@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 246,
-  "generatedAt": "2026-12-25T15:21:26.9589395+00:00",
+  "sequence": 247,
+  "generatedAt": "2026-12-26T11:46:08.7771996+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -4251,7 +4251,7 @@
     },
     {
       "path": "plugins/io.github.shimontu.ytm-synced-lyrics/manifest.json",
-      "sha256": "0f0d2956b8675dbb06d1410399c6353d46f7cfe4fdc88caafc3e30e575f62c55",
+      "sha256": "f39ef0d3b859467545a9c8381f5b3c103a776a0b0cebef0b0f704ef6834235dd",
       "size": 758
     },
     {
@@ -4292,6 +4292,26 @@
     {
       "path": "plugins/io.github.shimontu.ytm-synced-lyrics/versions/1.0.3/manifest.json",
       "sha256": "297684ae23b70325bb630af1c2b678debf9ee2f564a45cd506675b78e34dc948",
+      "size": 1926
+    },
+    {
+      "path": "plugins/io.github.shimontu.ytm-synced-lyrics/versions/1.0.4/changelog.md",
+      "sha256": "b89293134b95ee4271dcd829161b67c43f8bd0a93b3aa96fe1fb092d23465ff7",
+      "size": 1167
+    },
+    {
+      "path": "plugins/io.github.shimontu.ytm-synced-lyrics/versions/1.0.4/dependencies.json",
+      "sha256": "e2eae11a93371b5580425ea8457dfa3a96d5a31463a181c82e63d79c554aba5e",
+      "size": 1714
+    },
+    {
+      "path": "plugins/io.github.shimontu.ytm-synced-lyrics/versions/1.0.4/description.md",
+      "sha256": "ff778ddccca5ab9c6605101eb01a85023a94d8db01213ff9114fd01ee3c1f028",
+      "size": 3762
+    },
+    {
+      "path": "plugins/io.github.shimontu.ytm-synced-lyrics/versions/1.0.4/manifest.json",
+      "sha256": "2409b25d026554bc805ebea83f0b2173bcbf9f975c5cc94971f1562f491ba938",
       "size": 1926
     },
     {

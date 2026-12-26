@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/io.github.shimontu.ytm-synced-lyrics/1.0.4/io.github.shimontu.ytm-synced-lyrics-v1.0.4.macroDeckPlugin",
+  "sha256": "9c2eb32a66eeab0071cf98fb6980c87ca9e96625c302700edd1ef72dbced9253",
+  "size": 3472758,
+  "uploadedAt": "2026-12-26T11:23:00.886191+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/io.github.shimontu.ytm-synced-lyrics/assets/5bcf9cb21faafe66-5bcf9cb21faafe663ef8ddaa1cc08b4668e6413214e34d75f1393b43650543c5.svg",
+      "sha256": "5bcf9cb21faafe663ef8ddaa1cc08b4668e6413214e34d75f1393b43650543c5",
+      "size": 410,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/io.github.shimontu.ytm-synced-lyrics/assets/e8c17111a7008cd1-e8c17111a7008cd18c2329a51b76b5eb8cc42b5a91962825e36d51bc385bc0b2.png",
+        "sha256": "e8c17111a7008cd18c2329a51b76b5eb8cc42b5a91962825e36d51bc385bc0b2",
+        "size": 62129,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/io.github.shimontu.ytm-synced-lyrics/assets/125bd62118df6205-125bd62118df62051809bb8d229f23bf86de7597955b9ba9cdc0a76ce9ffb2b8.png",
+        "sha256": "125bd62118df62051809bb8d229f23bf86de7597955b9ba9cdc0a76ce9ffb2b8",
+        "size": 36692,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/io.github.shimontu.ytm-synced-lyrics/assets/3d78cd1a53e60649-3d78cd1a53e60649406c369ae2f6b0323e44262880edfb8f50b8d2e6ebba8e9d.png",
+        "sha256": "3d78cd1a53e60649406c369ae2f6b0323e44262880edfb8f50b8d2e6ebba8e9d",
+        "size": 417600,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.0.4",
+    "commit": "e99b1e7986afac0d9fd3680c9791ace7c4d9e7eb"
+  }
+}
