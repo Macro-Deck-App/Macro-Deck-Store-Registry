@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/index.schema.json",
   "version": 1,
-  "generatedAt": "2026-12-26T23:43:43.7440723+00:00",
+  "generatedAt": "2026-12-28T05:22:26.7720275+00:00",
   "plugins": [
     "app.counttogether.counttogether-macro-deck-plugin",
     "com.alexand7e.claude-usage",
@@ -47,6 +47,7 @@
     "com.sarti2004.midi-router",
     "com.sertaycil.discord-soundboard",
     "com.squibsland.beefweb",
+    "com.sroff.gemini-usage-meter",
     "com.suchbyte.ghub-batteries",
     "com.suchbyte.streamdeck-connector",
     "com.suchbyte.todo-list-plugin",

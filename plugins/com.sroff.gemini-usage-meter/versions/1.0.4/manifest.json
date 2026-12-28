@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.sroff.gemini-usage-meter/1.0.4/com.sroff.gemini-usage-meter-v1.0.4.macroDeckPlugin",
+  "sha256": "d333c32cf482235875581be8c3d3af05803dd85cb0d0fabc67f55c1d88fa3f21",
+  "size": 3472205,
+  "uploadedAt": "2026-12-27T22:16:18.036643+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.sroff.gemini-usage-meter/assets/771523d19b822fe0-771523d19b822fe0697c5309e92d20d5de903eacdfe80a32c2ed6dab31e5f11d.svg",
+      "sha256": "771523d19b822fe0697c5309e92d20d5de903eacdfe80a32c2ed6dab31e5f11d",
+      "size": 17114,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sroff.gemini-usage-meter/assets/f400e683a62f31da-f400e683a62f31da0c0d7f6c84a0484793990cc068c1c0fc6d400693d168f382.png",
+        "sha256": "f400e683a62f31da0c0d7f6c84a0484793990cc068c1c0fc6d400693d168f382",
+        "size": 12712,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sroff.gemini-usage-meter/assets/b6be841c83551cdc-b6be841c83551cdca8bb8f6ac60655e14273b01b088695e50450bafddf225f7e.png",
+        "sha256": "b6be841c83551cdca8bb8f6ac60655e14273b01b088695e50450bafddf225f7e",
+        "size": 22829,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.0.4",
+    "commit": "88b812782b1a7ddb8b7928987c391db28284b86a"
+  }
+}

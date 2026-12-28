@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.macro-deck.app/macrodeck-certificate-v2.schema.json",
+  "schemaVersion": 2,
+  "subject": {
+    "kind": "creator",
+    "id": "405715381026555150",
+    "name": "sroff"
+  },
+  "algorithm": "ed25519",
+  "certificateId": "cert_848f713a69b543c04ad80cc1935a14e8",
+  "publicKey": "MHQeovtsO3KW63C1KgkuYeE/EW8cj\u002B0q0gosPUlMQd4=",
+  "keyUsage": [
+    "package"
+  ],
+  "notBefore": "2026-12-26T21:41:15.8803417+00:00",
+  "notAfter": "2027-12-08T21:49:51.930249+00:00",
+  "issuedAt": "2026-12-26T21:41:15.8803417+00:00",
+  "rootKeyId": "root_2026",
+  "issuer": "cert_24148784d72c935869525b3822b3727d"
+}

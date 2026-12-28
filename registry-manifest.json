@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 250,
-  "generatedAt": "2026-12-27T21:24:48.332724+00:00",
+  "sequence": 251,
+  "generatedAt": "2026-12-28T05:22:26.7761381+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -237,6 +237,16 @@
     {
       "path": "certificates/cert_802602403fc35cf07e7e7de9ff90b64a.sig",
       "sha256": "caccfe73aba72b74ef6ee497523008e7b5923ad53811241eea171e1d73817d9d",
+      "size": 89
+    },
+    {
+      "path": "certificates/cert_848f713a69b543c04ad80cc1935a14e8.json",
+      "sha256": "5cfd9ab0352b112e6a3bec9c660a4dcd36cf5536da6f919e1203361222364eed",
+      "size": 627
+    },
+    {
+      "path": "certificates/cert_848f713a69b543c04ad80cc1935a14e8.sig",
+      "sha256": "f358b5979ba43da2640c9974c6c51f0ab46bd1b55d816bcb32b005849eca3f0e",
       "size": 89
     },
     {
@@ -621,8 +631,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "73f04339117b79d96c9c637116b6f6be0f4f52460ea742582a72d645d8db2103",
-      "size": 2823
+      "sha256": "bab438352acbd9d68afac2cf6773c23bcd682d20fc756ef67722d8470e16a574",
+      "size": 2859
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -3528,6 +3538,31 @@
       "path": "plugins/com.squibsland.beefweb/versions/0.0.5/manifest.json",
       "sha256": "715bde00ef724947bf2ebb440cfe54acaee467397e579fea0981c20ea98a8de7",
       "size": 1505
+    },
+    {
+      "path": "plugins/com.sroff.gemini-usage-meter/manifest.json",
+      "sha256": "984db18e041b08398dc50c08b78080eb73f42dcafae062eb21df9926e85903f4",
+      "size": 728
+    },
+    {
+      "path": "plugins/com.sroff.gemini-usage-meter/versions/1.0.4/changelog.md",
+      "sha256": "3871dd04b2cb036276d27fe8fdaf7357bbb87abc641552c09d82992f0a27b63a",
+      "size": 50
+    },
+    {
+      "path": "plugins/com.sroff.gemini-usage-meter/versions/1.0.4/dependencies.json",
+      "sha256": "c0ad4a55d0ba897664f4dba9da907b1e668ef599d84d9766374d2f9cc666c82d",
+      "size": 1742
+    },
+    {
+      "path": "plugins/com.sroff.gemini-usage-meter/versions/1.0.4/description.md",
+      "sha256": "4a795bdc671366b927c4e186afd317b88300e5d396baec29fbd27df780ce0948",
+      "size": 2270
+    },
+    {
+      "path": "plugins/com.sroff.gemini-usage-meter/versions/1.0.4/manifest.json",
+      "sha256": "ef07aab2aaf0b2c7590845d193cc8d64542670d5c3dbbcb5778cff85dd9979aa",
+      "size": 1534
     },
     {
       "path": "plugins/com.suchbyte.ghub-batteries/manifest.json",

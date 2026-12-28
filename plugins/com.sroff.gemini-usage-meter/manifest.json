@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "Usage Meter for Gemini",
+  "id": "com.sroff.gemini-usage-meter",
+  "latestVersion": "1.0.4",
+  "description": "Track 5-hour and weekly Gemini quotas via Antigravity CLI",
+  "publisher": "sroff",
+  "repository": "https://github.com/sroffthedev/gemini-usage-meter",
+  "license": "MIT",
+  "createdAt": "2026-12-28T05:22:26.7720275+00:00",
+  "updatedAt": "2026-12-28T05:22:26.7720275+00:00",
+  "supportedRids": [
+    "linux-x64",
+    "osx-arm64",
+    "win-x64"
+  ],
+  "tags": [
+    "ai",
+    "development",
+    "gemini",
+    "ia",
+    "quota"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": false
+  }
+}
