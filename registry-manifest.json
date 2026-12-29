@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 251,
-  "generatedAt": "2026-12-28T05:22:26.7761381+00:00",
+  "sequence": 252,
+  "generatedAt": "2026-12-29T12:20:20.5212104+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -4461,8 +4461,8 @@
     },
     {
       "path": "plugins/net.ziopuzzle.custombutton/manifest.json",
-      "sha256": "79c568afd35b91e1f9fbc1baf63026d249269697b54e96afa6f4c75d449d88a2",
-      "size": 754
+      "sha256": "fac306a681d57b5488a12f37c3f44ecc5876aa952195d815c7451f7db5423b02",
+      "size": 767
     },
     {
       "path": "plugins/net.ziopuzzle.custombutton/versions/0.32.1/changelog.md",
@@ -4642,6 +4642,26 @@
     {
       "path": "plugins/net.ziopuzzle.custombutton/versions/0.49.0/manifest.json",
       "sha256": "66d635c5087478869fabcfbf54847b16d4c929d07f59549a212f8c5512bdb41d",
+      "size": 3928
+    },
+    {
+      "path": "plugins/net.ziopuzzle.custombutton/versions/0.49.4/changelog.md",
+      "sha256": "b649daa85a275d53b1b5a462a4c0b91d3f6e287adc7d48b31282542c92acebd2",
+      "size": 2498
+    },
+    {
+      "path": "plugins/net.ziopuzzle.custombutton/versions/0.49.4/dependencies.json",
+      "sha256": "2ced7d6f8f3a524fea0cb3c557498e6fa4aa9da72d7ff1770e91a98c8a977f9e",
+      "size": 3499
+    },
+    {
+      "path": "plugins/net.ziopuzzle.custombutton/versions/0.49.4/description.md",
+      "sha256": "c477b7c1cd36d1c7ba6b69791d9d1bae39879090eeeed21ca675451fc3843a3d",
+      "size": 7953
+    },
+    {
+      "path": "plugins/net.ziopuzzle.custombutton/versions/0.49.4/manifest.json",
+      "sha256": "6e7fe9cf78b07d592b85d0145e1f66b0013fcf26bfb87712090282a44fb04c6f",
       "size": 3928
     },
     {

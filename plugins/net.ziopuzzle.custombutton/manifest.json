@@ -3,13 +3,13 @@
   "kind": "plugin",
   "name": "Custom Button",
   "id": "net.ziopuzzle.custombutton",
-  "latestVersion": "0.49.0",
+  "latestVersion": "0.49.4",
   "description": "Let\u0027s try making your own original button!",
   "publisher": "ziopuzzle",
   "repository": "https://github.com/ziopuzzle/MacroDeck3-CustomButton",
   "license": "MIT",
   "createdAt": "2026-09-27T12:38:43.975746+00:00",
-  "updatedAt": "2026-11-21T17:05:08.0625056+00:00",
+  "updatedAt": "2026-12-29T12:20:20.481357+00:00",
   "supportedRids": [
     "linux-arm64",
     "linux-x64",
@@ -18,8 +18,9 @@
     "win-x64"
   ],
   "tags": [
+    "visual",
     "productivity",
-    "visual"
+    "design"
   ],
   "ai": {
     "interaction": false,
