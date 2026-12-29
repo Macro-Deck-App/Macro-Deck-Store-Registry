@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 253,
-  "generatedAt": "2026-12-29T12:27:10.5544575+00:00",
+  "sequence": 254,
+  "generatedAt": "2026-12-29T20:09:02.9618795+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -641,8 +641,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "7fab04881ea448ab73a93305f1bcca8506028c522c073b724f0483270aaaee2d",
-      "size": 2906
+      "sha256": "6895da850d7c714a9c4c7dc7d9fee7f1f47030f15ccd157d493e18b6f5fe2ea6",
+      "size": 2936
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -3503,6 +3503,31 @@
       "path": "plugins/com.sarti2004.midi-router/versions/0.6.0/manifest.json",
       "sha256": "48c1e4975fe080acbcde6af9f819a006279c103467a3230b62c2bcc69d286b78",
       "size": 1855
+    },
+    {
+      "path": "plugins/com.sarti2004.musedeck/manifest.json",
+      "sha256": "e4af8a51fef68dfaeba13c1fa6360a600d1355af39877e04b1e44c1b5a33ea59",
+      "size": 669
+    },
+    {
+      "path": "plugins/com.sarti2004.musedeck/versions/1.0.1/changelog.md",
+      "sha256": "dd95d5e454acab6de1ab307a5f160f3dd42287e087fa4a02c455b1935f84c5e0",
+      "size": 14
+    },
+    {
+      "path": "plugins/com.sarti2004.musedeck/versions/1.0.1/dependencies.json",
+      "sha256": "abad697f75b80465a87992fe4baaf80dba8990a54cb513a5ac024e44cab99f4f",
+      "size": 1704
+    },
+    {
+      "path": "plugins/com.sarti2004.musedeck/versions/1.0.1/description.md",
+      "sha256": "b384cfbc3910a9c952e4783f0b9965a057c4ea5b9f4c9f6301369ee189b4a39d",
+      "size": 1859
+    },
+    {
+      "path": "plugins/com.sarti2004.musedeck/versions/1.0.1/manifest.json",
+      "sha256": "73d95f8add93e6428e358f5dd098b3d46298244ab2d25164012ed379c4f7d5b8",
+      "size": 1836
     },
     {
       "path": "plugins/com.sertaycil.discord-soundboard/manifest.json",
