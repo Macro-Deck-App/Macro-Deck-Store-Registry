@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 254,
-  "generatedAt": "2026-12-29T20:09:02.9618795+00:00",
+  "sequence": 255,
+  "generatedAt": "2026-12-29T20:10:55.7915942+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -2361,8 +2361,8 @@
     },
     {
       "path": "plugins/com.pyflat.device-battery-info/manifest.json",
-      "sha256": "bd604d05eb6d20ff9b39af396e7c1a8d263a96194d0ba109b899d1c855218f92",
-      "size": 838
+      "sha256": "8dfe6b491f3dd1a2050d86bc0e3a5839190092907c1976882801d500b737270c",
+      "size": 839
     },
     {
       "path": "plugins/com.pyflat.device-battery-info/versions/1.0.1/changelog.md",
@@ -2542,6 +2542,26 @@
     {
       "path": "plugins/com.pyflat.device-battery-info/versions/1.15.0/manifest.json",
       "sha256": "3d1a092681568f5c3ce70b9cef6a3978e127ecc874a55ae1e5982354ff62c7be",
+      "size": 1891
+    },
+    {
+      "path": "plugins/com.pyflat.device-battery-info/versions/1.16.0/changelog.md",
+      "sha256": "52da43ead4cdef21b79af0b392331db2d50c09cd16d94545c0e3e61dc8f42f5a",
+      "size": 235
+    },
+    {
+      "path": "plugins/com.pyflat.device-battery-info/versions/1.16.0/dependencies.json",
+      "sha256": "49d9bb22fabff6b34c585cdb9b9679a9a3c80fc67bcb52624d0b8ce1b4a5fadf",
+      "size": 1809
+    },
+    {
+      "path": "plugins/com.pyflat.device-battery-info/versions/1.16.0/description.md",
+      "sha256": "0a4f6c8f8e83aeaca031f1ebd0568ef97158091d30d54a8450351c2b744916c1",
+      "size": 9960
+    },
+    {
+      "path": "plugins/com.pyflat.device-battery-info/versions/1.16.0/manifest.json",
+      "sha256": "8ffba518ef291102a4e9e877d0f423d696665f5aa0210b2d368ee7f862070c3f",
       "size": 1891
     },
     {
