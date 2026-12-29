@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.mumumortis.vgn-vxe-keyboard-battery/1.0.4/com.mumumortis.vgn-vxe-keyboard-battery-v1.0.4.macroDeckPlugin",
+  "sha256": "31757042dae4e127215bb5f4793f6e6322f54771ec0da362334809cb21c76ea2",
+  "size": 2701741,
+  "uploadedAt": "2026-12-29T01:32:10.880177+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.mumumortis.vgn-vxe-keyboard-battery/assets/cf85ec823d5c43a9-cf85ec823d5c43a9539fff10b41f1ae8a3399d84b0ee13d2aa95569c92fcc892.svg",
+      "sha256": "cf85ec823d5c43a9539fff10b41f1ae8a3399d84b0ee13d2aa95569c92fcc892",
+      "size": 2690,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.mumumortis.vgn-vxe-keyboard-battery/assets/2d044ec0efe366fa-2d044ec0efe366fa2a23a9cc808b5f8c17267e5a4f197fe0ff917edc6a4cb880.png",
+        "sha256": "2d044ec0efe366fa2a23a9cc808b5f8c17267e5a4f197fe0ff917edc6a4cb880",
+        "size": 196918,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.mumumortis.vgn-vxe-keyboard-battery/assets/47989597b40352e8-47989597b40352e88d7cb426eba203f996244ff9d97a9c0c2d3abddabe7b0122.png",
+        "sha256": "47989597b40352e88d7cb426eba203f996244ff9d97a9c0c2d3abddabe7b0122",
+        "size": 183710,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.mumumortis.vgn-vxe-keyboard-battery/assets/d378890a1e34b8eb-d378890a1e34b8eb727bc68446fb23940cf049cf79f4484875af2ff6ba9d6ed0.png",
+        "sha256": "d378890a1e34b8eb727bc68446fb23940cf049cf79f4484875af2ff6ba9d6ed0",
+        "size": 174034,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.0.4",
+    "commit": "d8ec5609ec09a1180065e74165536ec33f75b0d6"
+  }
+}

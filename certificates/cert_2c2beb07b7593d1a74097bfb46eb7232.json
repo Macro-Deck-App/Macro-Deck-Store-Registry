@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.macro-deck.app/macrodeck-certificate-v2.schema.json",
+  "schemaVersion": 2,
+  "subject": {
+    "kind": "creator",
+    "id": "405918363395556622",
+    "name": "Mu Mu"
+  },
+  "algorithm": "ed25519",
+  "certificateId": "cert_2c2beb07b7593d1a74097bfb46eb7232",
+  "publicKey": "tPE1BWlUhfRI3uzJh0YUDDqXvMJjt7JJdnxXVy2PskU=",
+  "keyUsage": [
+    "package"
+  ],
+  "notBefore": "2026-12-28T07:18:17.5694111+00:00",
+  "notAfter": "2027-12-08T21:49:51.930249+00:00",
+  "issuedAt": "2026-12-28T07:18:17.5694111+00:00",
+  "rootKeyId": "root_2026",
+  "issuer": "cert_24148784d72c935869525b3822b3727d"
+}

@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/index.schema.json",
   "version": 1,
-  "generatedAt": "2026-12-28T05:22:26.7720275+00:00",
+  "generatedAt": "2026-12-29T12:27:10.5495179+00:00",
   "plugins": [
     "app.counttogether.counttogether-macro-deck-plugin",
     "com.alexand7e.claude-usage",
@@ -35,6 +35,7 @@
     "com.m-hume.windsurf-gauges",
     "com.molicherry.feishin-support",
     "com.multidisplayvcp.client",
+    "com.mumumortis.vgn-vxe-keyboard-battery",
     "com.mutedeck.mutedeck",
     "com.pyflat.device-battery-info",
     "com.pyflat.printer-control",

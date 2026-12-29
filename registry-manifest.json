@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 252,
-  "generatedAt": "2026-12-29T12:20:20.5212104+00:00",
+  "sequence": 253,
+  "generatedAt": "2026-12-29T12:27:10.5544575+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -107,6 +107,16 @@
     {
       "path": "certificates/cert_2a8eded53b82ca1a8f9d94b8cf641d21.sig",
       "sha256": "b7492acb7227d6686c64c954eab8433fad4d08611115d6bccc0c570908539d3b",
+      "size": 89
+    },
+    {
+      "path": "certificates/cert_2c2beb07b7593d1a74097bfb46eb7232.json",
+      "sha256": "e89bef89c9e6b530afbb2264e4643d6c7b788c6c043d2ab80a289521248c1b88",
+      "size": 622
+    },
+    {
+      "path": "certificates/cert_2c2beb07b7593d1a74097bfb46eb7232.sig",
+      "sha256": "b59889b05da953107a6c90569696f185d280769484f08317a6f4fc88f89e16db",
       "size": 89
     },
     {
@@ -631,8 +641,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "bab438352acbd9d68afac2cf6773c23bcd682d20fc756ef67722d8470e16a574",
-      "size": 2859
+      "sha256": "7fab04881ea448ab73a93305f1bcca8506028c522c073b724f0483270aaaee2d",
+      "size": 2906
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -2298,6 +2308,31 @@
       "path": "plugins/com.multidisplayvcp.client/versions/3.0.1/manifest.json",
       "sha256": "cf2f305984d9de968093cf8ad0620370e38f0d6e6239efddf7a015e326605799",
       "size": 3231
+    },
+    {
+      "path": "plugins/com.mumumortis.vgn-vxe-keyboard-battery/manifest.json",
+      "sha256": "64e871f72d087d3f1eb8a5d539efba3f198f23f483cfc687136f01e863763ad4",
+      "size": 964
+    },
+    {
+      "path": "plugins/com.mumumortis.vgn-vxe-keyboard-battery/versions/1.0.4/changelog.md",
+      "sha256": "8d66c2462954cb98936c0d3b19dc9fcb0fb5a43642a236394ba78ff6e33ad65a",
+      "size": 700
+    },
+    {
+      "path": "plugins/com.mumumortis.vgn-vxe-keyboard-battery/versions/1.0.4/dependencies.json",
+      "sha256": "49d9bb22fabff6b34c585cdb9b9679a9a3c80fc67bcb52624d0b8ce1b4a5fadf",
+      "size": 1809
+    },
+    {
+      "path": "plugins/com.mumumortis.vgn-vxe-keyboard-battery/versions/1.0.4/description.md",
+      "sha256": "042c71db8469583f260a68160b2c6c1d7f6598d1e4e9bc76f06578111c183092",
+      "size": 7831
+    },
+    {
+      "path": "plugins/com.mumumortis.vgn-vxe-keyboard-battery/versions/1.0.4/manifest.json",
+      "sha256": "e3cd77b0e9dcd097d03c2af3eb3519800b718100ab37d733f02fa239f3c9f43b",
+      "size": 1947
     },
     {
       "path": "plugins/com.mutedeck.mutedeck/manifest.json",
