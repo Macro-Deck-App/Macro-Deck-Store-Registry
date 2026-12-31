@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.musedeck/1.1.0/com.sarti2004.musedeck-v1.1.0.macroDeckPlugin",
+  "sha256": "68a711a0513ac4df6d0bdeae331bdd960efc0c3be6d680adaad3586de1dc1b67",
+  "size": 7289578,
+  "uploadedAt": "2026-12-31T16:35:51.554548+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.musedeck/assets/22caefa721e28a8c-22caefa721e28a8c734196be9ca6a709d2ce7056f11b455f8fcc28a46c618759.png",
+      "sha256": "22caefa721e28a8c734196be9ca6a709d2ce7056f11b455f8fcc28a46c618759",
+      "size": 4775,
+      "contentType": "image/png"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.musedeck/assets/906382565d3761c2-906382565d3761c2500bdea06c238b62b01887339d892ee16b4954189c8495b8.png",
+        "sha256": "906382565d3761c2500bdea06c238b62b01887339d892ee16b4954189c8495b8",
+        "size": 294315,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.musedeck/assets/0b25d573287996d5-0b25d573287996d5b149897aee9cfb1ca320aa72f6692d9c28212060a5b96e4b.png",
+        "sha256": "0b25d573287996d5b149897aee9cfb1ca320aa72f6692d9c28212060a5b96e4b",
+        "size": 159865,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.musedeck/assets/628a578616116dd7-628a578616116dd7d0e575c6b39991ae4965350e0a5ad8d2ccb2b9908bf781cf.png",
+        "sha256": "628a578616116dd7d0e575c6b39991ae4965350e0a5ad8d2ccb2b9908bf781cf",
+        "size": 166776,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.1.0",
+    "commit": "29c07dd335c704f036f1919962a52bf9ae0ea167"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 257,
-  "generatedAt": "2026-12-31T20:06:18.1433551+00:00",
+  "sequence": 258,
+  "generatedAt": "2026-12-31T20:06:38.8969194+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -3546,7 +3546,7 @@
     },
     {
       "path": "plugins/com.sarti2004.musedeck/manifest.json",
-      "sha256": "e4af8a51fef68dfaeba13c1fa6360a600d1355af39877e04b1e44c1b5a33ea59",
+      "sha256": "b8511b325b714e6c35fdea6aabb3b8b155cf9ad2998ed1c410dc6122d946821e",
       "size": 669
     },
     {
@@ -3567,6 +3567,26 @@
     {
       "path": "plugins/com.sarti2004.musedeck/versions/1.0.1/manifest.json",
       "sha256": "73d95f8add93e6428e358f5dd098b3d46298244ab2d25164012ed379c4f7d5b8",
+      "size": 1836
+    },
+    {
+      "path": "plugins/com.sarti2004.musedeck/versions/1.1.0/changelog.md",
+      "sha256": "cc7d570e8bdb1226c4cf6e469c7609cd1e99b23102e3621732b114403e43fc55",
+      "size": 35
+    },
+    {
+      "path": "plugins/com.sarti2004.musedeck/versions/1.1.0/dependencies.json",
+      "sha256": "abad697f75b80465a87992fe4baaf80dba8990a54cb513a5ac024e44cab99f4f",
+      "size": 1704
+    },
+    {
+      "path": "plugins/com.sarti2004.musedeck/versions/1.1.0/description.md",
+      "sha256": "419bc90fd0da34cece1602fa1f36b1d30bf831167832b7675cb4781a5d9be4e7",
+      "size": 2122
+    },
+    {
+      "path": "plugins/com.sarti2004.musedeck/versions/1.1.0/manifest.json",
+      "sha256": "a37ab709e99ac2cff8f8922f6c5917d167f20fd650f7f0497e51784d971471fc",
       "size": 1836
     },
     {
