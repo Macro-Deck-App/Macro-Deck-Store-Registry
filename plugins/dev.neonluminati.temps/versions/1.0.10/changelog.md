@@ -1,0 +1,3 @@
+- Name the graphics drivers that provide GPU temperature and GPU load, including NVIDIA and Intel.
+- Name Cooler Control as the Commander control app, and document direct USB/HID coolant reads.
+- Shorten the Store description so it states what the plugin shows.

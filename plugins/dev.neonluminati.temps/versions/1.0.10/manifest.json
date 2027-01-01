@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/dev.neonluminati.temps/1.0.10/dev.neonluminati.temps-v1.0.10.macroDeckPlugin",
+  "sha256": "092731f54d04e101fa165228afa2beaa5f44a411a201c82eefb748718a017893",
+  "size": 2233518,
+  "uploadedAt": "2026-12-31T21:45:31.853946+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/dev.neonluminati.temps/assets/10f9407940ea0201-10f9407940ea0201ec799a10d77b73ce23122b26370aab8fa766984d40180399.svg",
+      "sha256": "10f9407940ea0201ec799a10d77b73ce23122b26370aab8fa766984d40180399",
+      "size": 379,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/dev.neonluminati.temps/assets/c7ef71f067b1eedc-c7ef71f067b1eedc54b9c09737bc4ae0665ace47d737c325622f6dea0b56015f.png",
+        "sha256": "c7ef71f067b1eedc54b9c09737bc4ae0665ace47d737c325622f6dea0b56015f",
+        "size": 55719,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.0.10",
+    "commit": "5cd97bd0ee6b8054f326008874dc8d4b4102ad40"
+  }
+}

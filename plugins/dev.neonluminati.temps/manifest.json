@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "Computer Temps",
+  "id": "dev.neonluminati.temps",
+  "latestVersion": "1.0.10",
+  "description": "Shows CPU, GPU, RAM, SSD, and coolant temperatures as history graphs, plus a dashboard for load, usage, and the clock.",
+  "publisher": "Neonluminati",
+  "repository": "https://github.com/Neonluminati/TempsPlugin",
+  "license": "MIT",
+  "createdAt": "2027-01-01T22:54:16.6678865+00:00",
+  "updatedAt": "2027-01-01T22:54:16.6678865+00:00",
+  "supportedRids": [
+    "linux-arm64",
+    "linux-x64"
+  ],
+  "tags": [
+    "system",
+    "system-info"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": false
+  }
+}

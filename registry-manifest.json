@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 258,
-  "generatedAt": "2026-12-31T20:06:38.8969194+00:00",
+  "sequence": 259,
+  "generatedAt": "2027-01-01T22:54:16.672782+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -641,8 +641,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "6895da850d7c714a9c4c7dc7d9fee7f1f47030f15ccd157d493e18b6f5fe2ea6",
-      "size": 2936
+      "sha256": "fc5f8ca76d54c5d9e39a2cd29ebbadc34858d1e6fd7955f1700a14e07a77dd34",
+      "size": 2966
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -4373,6 +4373,31 @@
       "path": "plugins/dev.neon.battery-widget/versions/1.0.3/manifest.json",
       "sha256": "20ae28d12607464cfc26da4434c0047ad6575b4f1f73a871b1369cd11ca6ed26",
       "size": 1159
+    },
+    {
+      "path": "plugins/dev.neonluminati.temps/manifest.json",
+      "sha256": "165d52cea47f44002f7baf359eaa42a338eec94ebbf2b69d43ae16c001d3de2b",
+      "size": 731
+    },
+    {
+      "path": "plugins/dev.neonluminati.temps/versions/1.0.10/changelog.md",
+      "sha256": "43a780090b7536c1b4f4d9338540550619a6372e4c6dbb99974fbc50b3217301",
+      "size": 262
+    },
+    {
+      "path": "plugins/dev.neonluminati.temps/versions/1.0.10/dependencies.json",
+      "sha256": "2c27e9551380757e2d4d04c727528cfc74eed1ca925a39051abe2ee4bbf1ff19",
+      "size": 1666
+    },
+    {
+      "path": "plugins/dev.neonluminati.temps/versions/1.0.10/description.md",
+      "sha256": "bf7877397f37c50692533c203b666edbae82a420e16a8d7741785c7ec9b61ce8",
+      "size": 3572
+    },
+    {
+      "path": "plugins/dev.neonluminati.temps/versions/1.0.10/manifest.json",
+      "sha256": "f943f14ce99db664476a0fc9f1725e6149a16c231af6f10bb90cb8fbdc84f895",
+      "size": 1166
     },
     {
       "path": "plugins/dev.neonluminati.weatherzone/manifest.json",
