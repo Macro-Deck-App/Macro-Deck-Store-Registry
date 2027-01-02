@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/index.schema.json",
   "version": 1,
-  "generatedAt": "2027-01-01T22:54:16.6678865+00:00",
+  "generatedAt": "2027-01-02T08:22:52.3790656+00:00",
   "plugins": [
     "app.counttogether.counttogether-macro-deck-plugin",
     "com.alexand7e.claude-usage",
@@ -20,6 +20,7 @@
     "com.eddyvenus.vikunja",
     "com.hashashin.fxcommands",
     "com.inariix.mbxhub-plugin",
+    "com.itaimarom.ai-usage-hub",
     "com.itaimarom.ip-camera",
     "com.itaimarom.libre-hardware-monitor",
     "com.itaimarom.openrgb",

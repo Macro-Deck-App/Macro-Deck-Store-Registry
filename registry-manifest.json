@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 259,
-  "generatedAt": "2027-01-01T22:54:16.672782+00:00",
+  "sequence": 260,
+  "generatedAt": "2027-01-02T08:22:52.3836552+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -641,8 +641,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "fc5f8ca76d54c5d9e39a2cd29ebbadc34858d1e6fd7955f1700a14e07a77dd34",
-      "size": 2966
+      "sha256": "6d0799c519a9d3325e5a33d0907ea7395d908bb45a801d09a133cf3628cc79f2",
+      "size": 3000
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -1533,6 +1533,31 @@
       "path": "plugins/com.inariix.mbxhub-plugin/versions/0.1.7/manifest.json",
       "sha256": "fa8c409dae314acdccf836ad696791889adec1fee38183d855d09abd16d7cb80",
       "size": 1855
+    },
+    {
+      "path": "plugins/com.itaimarom.ai-usage-hub/manifest.json",
+      "sha256": "02c09bc17d08289eead91c169227c10703c04c19c355c7daf818e9d7584eefe3",
+      "size": 808
+    },
+    {
+      "path": "plugins/com.itaimarom.ai-usage-hub/versions/1.13.1/changelog.md",
+      "sha256": "b55b9cfcb7062c278f46e60c5edcd8eb3b0cd8d8188a62c7699ba07e5f6e0e5e",
+      "size": 1617
+    },
+    {
+      "path": "plugins/com.itaimarom.ai-usage-hub/versions/1.13.1/dependencies.json",
+      "sha256": "2c27e9551380757e2d4d04c727528cfc74eed1ca925a39051abe2ee4bbf1ff19",
+      "size": 1666
+    },
+    {
+      "path": "plugins/com.itaimarom.ai-usage-hub/versions/1.13.1/description.md",
+      "sha256": "0eda8e8bb0f5076dddf98368a52b37479d020d53a217c950ec8414846f3cdfa3",
+      "size": 53615
+    },
+    {
+      "path": "plugins/com.itaimarom.ai-usage-hub/versions/1.13.1/manifest.json",
+      "sha256": "d9c944eb9d8ab3666176fde58387ad9f232969c72cad6c79e593d641c6c642de",
+      "size": 2560
     },
     {
       "path": "plugins/com.itaimarom.ip-camera/manifest.json",

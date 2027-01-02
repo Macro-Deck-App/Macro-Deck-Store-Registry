@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.itaimarom.ai-usage-hub/1.13.1/com.itaimarom.ai-usage-hub-v1.13.1.macroDeckPlugin",
+  "sha256": "0137fa7a5535cf418851b60ab68a7d55bd4f79abb3be8a60b6f5e69cd5229068",
+  "size": 4297255,
+  "uploadedAt": "2027-01-02T01:21:41.033317+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.itaimarom.ai-usage-hub/assets/c2f160d8f02d8185-c2f160d8f02d81857b6d9e2c8d270082d32e59a599cace34c94bf8669aaa6242.svg",
+      "sha256": "c2f160d8f02d81857b6d9e2c8d270082d32e59a599cace34c94bf8669aaa6242",
+      "size": 1531,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.itaimarom.ai-usage-hub/assets/719a08daf13bc501-719a08daf13bc5010a70d0fb9b95fee700ba9978a053384694bca41085f2cfbf.png",
+        "sha256": "719a08daf13bc5010a70d0fb9b95fee700ba9978a053384694bca41085f2cfbf",
+        "size": 466401,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.itaimarom.ai-usage-hub/assets/3173c260ee426528-3173c260ee42652822242c36ac8bc61d9c6b6bdc6b77ebd8698573a12d655deb.png",
+        "sha256": "3173c260ee42652822242c36ac8bc61d9c6b6bdc6b77ebd8698573a12d655deb",
+        "size": 619951,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.itaimarom.ai-usage-hub/assets/e61ce93aca8e4987-e61ce93aca8e49871039c5257e99866b67d731c161c5f340d48a1888200f5030.png",
+        "sha256": "e61ce93aca8e49871039c5257e99866b67d731c161c5f340d48a1888200f5030",
+        "size": 654323,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.itaimarom.ai-usage-hub/assets/b349a3c91c83392d-b349a3c91c83392d952451677f9928fc536289b5c28795947fdb2e972c3834b9.png",
+        "sha256": "b349a3c91c83392d952451677f9928fc536289b5c28795947fdb2e972c3834b9",
+        "size": 515376,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.itaimarom.ai-usage-hub/assets/161c31d4f53f6262-161c31d4f53f6262875be484ae284c1b0236bc04751c9063acf49920bf533468.png",
+        "sha256": "161c31d4f53f6262875be484ae284c1b0236bc04751c9063acf49920bf533468",
+        "size": 743339,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "v1.13.1",
+    "commit": "8709033684aad1fcb479a57e5aa48f543f80472c"
+  }
+}

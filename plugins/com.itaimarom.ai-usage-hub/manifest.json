@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "AI Usage Hub",
+  "id": "com.itaimarom.ai-usage-hub",
+  "latestVersion": "1.13.1",
+  "description": "Track AI quotas, credits and rate limits from 17 provider with widgets, alerts and history on your deck.",
+  "publisher": "ItaiMarom",
+  "repository": "https://github.com/dominic25/ItaiMarom.AiUsagePlugin",
+  "license": "Apache-2.0",
+  "createdAt": "2027-01-02T08:22:52.3790656+00:00",
+  "updatedAt": "2027-01-02T08:22:52.3790656+00:00",
+  "supportedRids": [
+    "linux-x64",
+    "osx-arm64",
+    "win-x64"
+  ],
+  "tags": [
+    "ai",
+    "development",
+    "quota",
+    "token-usage",
+    "rate-limits",
+    "dashboard"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": true
+  }
+}
