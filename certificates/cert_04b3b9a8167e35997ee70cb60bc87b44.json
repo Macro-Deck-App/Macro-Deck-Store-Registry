@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.macro-deck.app/macrodeck-certificate-v2.schema.json",
+  "schemaVersion": 2,
+  "subject": {
+    "kind": "creator",
+    "id": "406411108367205180",
+    "name": "Dhruv"
+  },
+  "algorithm": "ed25519",
+  "certificateId": "cert_04b3b9a8167e35997ee70cb60bc87b44",
+  "publicKey": "4TUd4gQwgGv6nV7ENEjx6\u002BEiZPlYSpDwo31wZQD2S98=",
+  "keyUsage": [
+    "package"
+  ],
+  "notBefore": "2026-12-31T16:52:21.5017525+00:00",
+  "notAfter": "2027-12-08T21:49:51.930249+00:00",
+  "issuedAt": "2026-12-31T16:52:21.5017525+00:00",
+  "rootKeyId": "root_2026",
+  "issuer": "cert_24148784d72c935869525b3822b3727d"
+}

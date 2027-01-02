@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "kind": "plugin",
+  "name": "Quadra \u2014 System Resource Monitor",
+  "id": "com.dhruv.quadra",
+  "latestVersion": "1.0.0",
+  "description": "Monitor your top four active, resource-intensive applications on Windows directly from Macro Deck with Quadra. Track live CPU and RAM usage through a compact, responsive widget.",
+  "publisher": "Dhruv",
+  "repository": "https://github.com/dhruv-s1/quadra-macro-deck",
+  "license": "MIT",
+  "createdAt": "2027-01-02T11:50:49.629223+00:00",
+  "updatedAt": "2027-01-02T11:50:49.629223+00:00",
+  "supportedRids": [
+    "win-x64"
+  ],
+  "tags": [
+    "system",
+    "monitoring",
+    "system-monitor",
+    "cpu",
+    "ram",
+    "performance",
+    "process-monitor",
+    "dashboard",
+    "resource-monitor"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": false
+  }
+}

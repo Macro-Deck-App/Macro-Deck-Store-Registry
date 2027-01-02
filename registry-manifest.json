@@ -1,13 +1,23 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 260,
-  "generatedAt": "2027-01-02T08:22:52.3836552+00:00",
+  "sequence": 261,
+  "generatedAt": "2027-01-02T11:50:49.633447+00:00",
   "files": [
     {
       "path": "categories.json",
       "sha256": "374642da3092e634a6a5686138e721c9522d43e02e0a0d4a59eccd8f7c014050",
       "size": 5533
+    },
+    {
+      "path": "certificates/cert_04b3b9a8167e35997ee70cb60bc87b44.json",
+      "sha256": "0600a1cd4d787f7c56740190902ea4ca943ee328e610d718bae7c7f05aa66672",
+      "size": 627
+    },
+    {
+      "path": "certificates/cert_04b3b9a8167e35997ee70cb60bc87b44.sig",
+      "sha256": "29aa5580bbff8e8b99c926879004cb2142cceb7cc09159f314e9aac5ae379998",
+      "size": 89
     },
     {
       "path": "certificates/cert_0695d90249e0b39640adf8e5d7abf6bb.json",
@@ -641,8 +651,8 @@
     },
     {
       "path": "index.json",
-      "sha256": "6d0799c519a9d3325e5a33d0907ea7395d908bb45a801d09a133cf3628cc79f2",
-      "size": 3000
+      "sha256": "6de5d7a1ac3d693b47bbfd239e8bc515e190b43778a1ef483fe5e27e8cd2f533",
+      "size": 3023
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
@@ -1153,6 +1163,31 @@
       "path": "plugins/com.cjhackeryt.sysvolumemixer/versions/26.11.30/manifest.json",
       "sha256": "80791abab500e0ce4dcc6c850717d4221790e8c6c083cfe6964d60b30cf1fa44",
       "size": 2238
+    },
+    {
+      "path": "plugins/com.dhruv.quadra/manifest.json",
+      "sha256": "c12100f50fd9347ef83bc3c7409c3a07d3f1d1aae8a3e18755c2bafcbaeeab82",
+      "size": 904
+    },
+    {
+      "path": "plugins/com.dhruv.quadra/versions/1.0.0/changelog.md",
+      "sha256": "f4148635db70f748e93aa46dea196a41390e849071397467c10ef27ad67b6d7b",
+      "size": 511
+    },
+    {
+      "path": "plugins/com.dhruv.quadra/versions/1.0.0/dependencies.json",
+      "sha256": "9796feb49ee6e6c2adc0001410be7d36f366b47c22a7be368c811ccd4b2ad753",
+      "size": 2025
+    },
+    {
+      "path": "plugins/com.dhruv.quadra/versions/1.0.0/description.md",
+      "sha256": "0dac4db29ed4bfa4f581f238c0ef41b41525be17d7ff51a573f57e2e22fb8f30",
+      "size": 3216
+    },
+    {
+      "path": "plugins/com.dhruv.quadra/versions/1.0.0/manifest.json",
+      "sha256": "03674c3f8474be9a2d9da0110a81341da9d4bf87d2ddac126903d1b3cfc07c29",
+      "size": 1806
     },
     {
       "path": "plugins/com.diegofdezab.volume-mixer/manifest.json",

@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/index.schema.json",
   "version": 1,
-  "generatedAt": "2027-01-02T08:22:52.3790656+00:00",
+  "generatedAt": "2027-01-02T11:50:49.629223+00:00",
   "plugins": [
     "app.counttogether.counttogether-macro-deck-plugin",
     "com.alexand7e.claude-usage",
@@ -13,6 +13,7 @@
     "com.cjhackeryt.spicetifydeck",
     "com.cjhackeryt.steelseriessonar",
     "com.cjhackeryt.sysvolumemixer",
+    "com.dhruv.quadra",
     "com.diegofdezab.volume-mixer",
     "com.dodecadev.gpu-z",
     "com.dodecadev.philips-hue",

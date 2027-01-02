@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/plugins/com.dhruv.quadra/1.0.0/com.dhruv.quadra-v1.0.0.macroDeckPlugin",
+  "sha256": "d68b900474475d50e514bcc49a085153f490ae2b4bb8b6dbd3f4acfddf71e80b",
+  "size": 2051393,
+  "uploadedAt": "2027-01-02T09:21:01.692164+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/plugins/com.dhruv.quadra/assets/4d629c7fb71e187c-4d629c7fb71e187cc2eeb9d4145a186f0b25bc3b16a0eba075dee63dbbf1254c.svg",
+      "sha256": "4d629c7fb71e187cc2eeb9d4145a186f0b25bc3b16a0eba075dee63dbbf1254c",
+      "size": 705,
+      "contentType": "image/svg\u002Bxml"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.dhruv.quadra/assets/9fc3d9a6af425de7-9fc3d9a6af425de7606bb2daa8aeb5df046cfe0fac1e0e61e17bed639ea86bcc.png",
+        "sha256": "9fc3d9a6af425de7606bb2daa8aeb5df046cfe0fac1e0e61e17bed639ea86bcc",
+        "size": 460864,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.dhruv.quadra/assets/7f1ce56d2d2a3ad6-7f1ce56d2d2a3ad609795192aa1d79525edd371a6404b7984c70dfd2e01fedad.png",
+        "sha256": "7f1ce56d2d2a3ad609795192aa1d79525edd371a6404b7984c70dfd2e01fedad",
+        "size": 75347,
+        "contentType": "image/png"
+      },
+      {
+        "url": "https://store-assets.macro-deck.app/plugins/com.dhruv.quadra/assets/4c702c486ab6cbbb-4c702c486ab6cbbb32b2ed0356cc85b7e4344a7d8beceffb70ed06291e1b2a0f.png",
+        "sha256": "4c702c486ab6cbbb32b2ed0356cc85b7e4344a7d8beceffb70ed06291e1b2a0f",
+        "size": 128210,
+        "contentType": "image/png"
+      }
+    ]
+  },
+  "source": {
+    "tag": "1.0.0",
+    "commit": "190d6a5b1cfcc4eeac19240ee0f238f4e2e24b5b"
+  }
+}
