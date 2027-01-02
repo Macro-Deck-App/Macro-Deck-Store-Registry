@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/icon-pack.schema.json",
+  "kind": "iconPack",
+  "name": "ION / CIRCUIT",
+  "id": "com.christiantavares.a-icon-pack",
+  "latestVersion": "1.0.0",
+  "description": "Neon-tech icon set with 42 icons for Macro Deck controls.",
+  "publisher": "Christian Tavares",
+  "license": "MIT",
+  "createdAt": "2027-01-02T11:51:44.7711808+00:00",
+  "updatedAt": "2027-01-02T11:51:44.7711808+00:00",
+  "tags": [
+    "icons",
+    "other",
+    "neon",
+    "controls"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": true
+  }
+}

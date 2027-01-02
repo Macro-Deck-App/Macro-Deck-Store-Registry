@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../../schemas/release.schema.json",
+  "url": "https://store-assets.macro-deck.app/icon-packs/com.christiantavares.a-icon-pack/1.0.0/com.christiantavares.a-icon-pack-v1.0.0.macroDeckIconPack",
+  "sha256": "707c399c55fefb6c56a0d9fbf199097e0129993bad95483f684056653f1a87f2",
+  "size": 282364,
+  "uploadedAt": "2027-01-02T11:43:40.208979+00:00",
+  "media": {
+    "icon": {
+      "url": "https://store-assets.macro-deck.app/icon-packs/com.christiantavares.a-icon-pack/assets/8825a9d8bf97123e-8825a9d8bf97123e890a99ef9f098ec2eeda1efc087e663b7b85139840972246.png",
+      "sha256": "8825a9d8bf97123e890a99ef9f098ec2eeda1efc087e663b7b85139840972246",
+      "size": 28829,
+      "contentType": "image/png"
+    },
+    "screenshots": [
+      {
+        "url": "https://store-assets.macro-deck.app/icon-packs/com.christiantavares.a-icon-pack/assets/9d940e9c953cb924-9d940e9c953cb924a241218e6d4f8eae7290390be8628046bca22f53c3593b0e.png",
+        "sha256": "9d940e9c953cb924a241218e6d4f8eae7290390be8628046bca22f53c3593b0e",
+        "size": 487899,
+        "contentType": "image/png"
+      }
+    ]
+  }
+}

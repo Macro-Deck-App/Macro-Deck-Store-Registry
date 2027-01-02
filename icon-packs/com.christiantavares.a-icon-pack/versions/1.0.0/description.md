@@ -1,0 +1,1 @@
+ION / CIRCUIT is a neon-tech set of 42 control icons for Macro Deck. The AI-generated artwork uses text-free pictograms, colored housings and transparent corners. Assign actions and states separately in Macro Deck; the icons do not execute actions. The Discord and OBS-inspired designs are original motifs, not official logos. This is not an official Discord or OBS product.
